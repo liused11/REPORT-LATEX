@@ -1,0 +1,1462 @@
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.4) (preloaded format=xelatex 2025.12.7)  7 DEC 2025 18:27
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./fastpass-final-proposol.tex
+(fastpass-final-proposol.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+(cpe-thai-project.cls
+
+LaTeX Warning: You have requested document class `cpe-thai-project',
+               but the document class provides `cpe-grad'.
+
+Document Class: cpe-grad 2016/05/30 CPE,KMUTT latex class
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/base\size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count271
+\c@chapter=\count272
+\c@section=\count273
+\c@subsection=\count274
+\c@subsubsection=\count275
+\c@paragraph=\count276
+\c@subparagraph=\count277
+\c@figure=\count278
+\c@table=\count279
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+Document Style `CPE thesis/report'.
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count280
+\Gm@cntv=\count281
+\c@Gm@tempcnt=\count282
+\Gm@bindingoffset=\dimen149
+\Gm@wd@mp=\dimen150
+\Gm@odd@mp=\dimen151
+\Gm@even@mp=\dimen152
+\Gm@layoutwidth=\dimen153
+\Gm@layoutheight=\dimen154
+\Gm@layouthoffset=\dimen155
+\Gm@layoutvoffset=\dimen156
+\Gm@dimlist=\toks18
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen157
+\Gin@req@width=\dimen158
+) (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen159
+\ar@mcellbox=\box53
+\extrarowheight=\dimen160
+\NC@list=\toks19
+\extratabsurround=\skip51
+\backup@length=\skip52
+\ar@cellbox=\box54
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks20
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip53
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen161
+))
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen162
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count283
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count284
+\leftroot@=\count285
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count286
+\DOTSCASE@=\count287
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box55
+\strutbox@=\box56
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen163
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count288
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count289
+\dotsspace@=\muskip17
+\c@parentequation=\count290
+\dspbrk@lvl=\count291
+\tag@help=\toks22
+\row@=\count292
+\column@=\count293
+\maxfields@=\count294
+\andhelp@=\toks23
+\eqnshift@=\dimen164
+\alignsep@=\dimen165
+\tagshift@=\dimen166
+\tagwidth@=\dimen167
+\totwidth@=\dimen168
+\lineht@=\dimen169
+\@envbody=\toks24
+\multlinegap=\skip54
+\multlinetaggap=\skip55
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/xelatex/mathspec\mathspec.sty
+Package: mathspec 2016/12/22 v0.2b LaTeX Package (Mathematics font selection fo
+r XeLaTeX)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count295
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-11-06 L3 programming layer (loader) 
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xet
+ex.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count296
+\g__pdfannot_backend_int=\count297
+\g__pdfannot_backend_link_int=\count298
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex
+.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count299
+\l__fontspec_language_int=\count300
+\l__fontspec_strnum_int=\count301
+\l__fontspec_tmp_int=\count302
+\l__fontspec_tmpa_int=\count303
+\l__fontspec_tmpb_int=\count304
+\l__fontspec_tmpc_int=\count305
+\l__fontspec_em_int=\count306
+\l__fontspec_emdef_int=\count307
+\l__fontspec_strong_int=\count308
+\l__fontspec_strongdef_int=\count309
+\l__fontspec_tmpa_dim=\dimen170
+\l__fontspec_tmpb_dim=\dimen171
+\l__fontspec_tmpc_dim=\dimen172
+ (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg))
+) (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks26
+\XKV@tempa@toks=\toks27
+)
+\XKV@depth=\count310
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\c@eu@=\count311
+\c@eu@i=\count312
+\c@mkern=\count313
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/xelatex/xunicode\xunicode.sty
+File: xunicode.sty 2011/09/09 v0.981 provides access to latin accents and many 
+other characters in Unicode lower plane
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/tipa\t3enc.def
+File: t3enc.def 2001/12/31 T3 encoding
+)
+\tipaTiiicode=\count314
+\tipasavetokens=\toks28
+\tipachecktokens=\toks29
+LaTeX Encoding Info:    Redeclaring text command \nobreakspace (encoding TU) on
+ input line 1725.
+LaTeX Encoding Info:    Redeclaring text command \copyright (encoding TU) on in
+put line 1739.
+LaTeX Encoding Info:    Redeclaring text command \AA (encoding TU) on input lin
+e 1785.
+LaTeX Encoding Info:    Redeclaring text command \aa (encoding TU) on input lin
+e 1842.
+LaTeX Encoding Info:    Redeclaring text command \textrhookopeno (encoding TU) 
+on input line 3119.
+LaTeX Encoding Info:    Redeclaring text command \textaolig (encoding TU) on in
+put line 3729.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/xltxtra\xltxtra.sty
+Package: xltxtra 2018/12/31 v0.7 Improvements for the "XeLaTeX" format
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/realscripts\realscripts
+.sty
+Package: realscripts 2016/02/13 v0.3d Access OpenType subscripts and superscrip
+ts
+\subsupersep=\dimen173
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/metalogo\metalogo.sty
+Package: metalogo 2010/05/29 v0.12 Extended TeX logo macros
+\xl@everylogo=\toks30
+\xl@@everylogo=\toks31
+LaTeX Info: Redefining \TeX on input line 193.
+LaTeX Info: Redefining \LaTeX on input line 202.
+LaTeX Info: Redefining \LaTeXe on input line 219.
+)
+\l__xetex_show_hyphens_wrapping_box=\box57
+\l__xetex_show_hyphens_temp_box=\box58
+\l__xetex_show_hyphens_final_box=\box59
+\g__xetex_show_hyphens_word_box=\box60
+) (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip56
+\enit@outerparindent=\dimen174
+\enit@toks=\toks32
+\enit@inbox=\box61
+\enit@count@id=\count315
+\enitdp@description=\count316
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count317
+\float@exts=\toks33
+\float@box=\box62
+\@float@everytoks=\toks34
+\@floatcapt=\box63
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/tools\indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count318
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen175
+\Hy@linkcounter=\count319
+\Hy@pagecounter=\count320
+ (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+) (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count321
+ (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/greek-fontenc\puenc-gre
+ek.def
+File: puenc-greek.def 2023-09-12 2.5 Greek LICRs for PDF strings
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/greek-fontenc\greek-fon
+tenc.def
+File: greek-fontenc.def 2023-09-12 2.5 Common Greek font encoding definitions
+)
+LaTeX Encoding Info:    Redeclaring text command \textmu (encoding PU) on input
+ line 179.
+)
+LaTeX Encoding Info:    Redeclaring text command \textohm (encoding PU) on inpu
+t line 1176.
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count322
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen176
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count323
+\Field@Width=\dimen177
+\Fld@charsize=\dimen178
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count324
+\c@Item=\count325
+\c@Hfootnote=\count326
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
+\pdfm@box=\box64
+\c@Hy@AnnotLevel=\count327
+\HyField@AnnotCount=\count328
+\Fld@listcount=\count329
+\c@bookmark@seq@number=\count330
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip57
+)
+Package hyperref Info: Option `linktocpage' set `true' on input line 62.
+Package hyperref Info: Option `colorlinks' set `true' on input line 62.
+\bibindent=\dimen179
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/base\latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
+)
+\c@definition=\count331
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box65
+\beforetitleunit=\skip58
+\aftertitleunit=\skip59
+\ttl@plus=\dimen180
+\ttl@minus=\dimen181
+\ttl@toksa=\toks35
+\titlewidth=\dimen182
+\titlewidthlast=\dimen183
+\titlewidthfirst=\dimen184
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen185
+\TX@old@table=\dimen186
+\TX@old@col=\dimen187
+\TX@target=\dimen188
+\TX@delta=\dimen189
+\TX@cols=\count332
+\TX@ftn=\toks36
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
+\everycr=\toks37
+\minrowclearance=\skip60
+\rownum=\count333
+)
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\polyglossia
+.sty
+Package: polyglossia 2025/09/22 v2.8 Modern multilingual typesetting with XeLaT
+eX and LuaLaTeX
+\l_xpg_alias_keyvals_int=\count334
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-latex
+.ldf
+File: gloss-latex.ldf polyglossia: module for default language
+))
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-thai.
+ldf
+File: gloss-thai.ldf polyglossia: module for Thai
+)
+
+Package polyglossia Info: Default language is thai
+
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-engli
+sh.ldf
+File: gloss-english.ldf polyglossia: module for English
+)
+
+Package fontspec Info: 
+(fontspec)             Script 'Thai' not explicitly supported within font 'TH
+(fontspec)             Sarabun New'. Check the typeset output, and if it is
+(fontspec)             okay then ignore this warning. Otherwise a different
+(fontspec)             font should be chosen.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/B scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/I scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/BI scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'THSarabunNew(0)' created for font 'TH
+(fontspec)             Sarabun New' with options [Script=Thai,Scale=1.23].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun New/OT:script=thai;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->s*[1.23]"TH Sarabun
+(fontspec)             New/B/OT:script=thai;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun New/I/OT:script=thai;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun New/BI/OT:script=thai;language=dflt;"
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/B scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/B scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/I scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/I scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/BI scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             TH Sarabun New/BI scale = 1.23.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'THSarabunNew(1)' created for font 'TH
+(fontspec)             Sarabun New' with options
+(fontspec)             [Mapping=tex-text,Scale=1.23,LetterSpace=0.0,Ligatures=T
+eX,Scale=1.23,LetterSpace=0,WordSpace=1.0,FakeStretch=1.0,Mapping=tex-text].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun
+(fontspec)             New/OT:script=latn;language=dflt;letterspace=0.0;letters
+pace=0;extend=1.0;mapping=tex-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->s*[1.23]"TH Sarabun
+(fontspec)             New/B/OT:script=latn;language=dflt;letterspace=0.0;lette
+rspace=0;extend=1.0;mapping=tex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun
+(fontspec)             New/I/OT:script=latn;language=dflt;letterspace=0.0;lette
+rspace=0;extend=1.0;mapping=tex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->s*[1.23]"TH
+(fontspec)             Sarabun
+(fontspec)             New/BI/OT:script=latn;language=dflt;letterspace=0.0;lett
+erspace=0;extend=1.0;mapping=tex-text;"
+
+LaTeX Font Info:    Font shape `TU/THSarabunNew(1)/m/n' will be
+(Font)              scaled to size 12.29996pt on input line 20.
+\c@theorem=\count335
+\c@lemma=\count336
+\c@corollary=\count337
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip61
+\RaggedLeftLeftskip=\skip62
+\RaggedRightLeftskip=\skip63
+\CenteringRightskip=\skip64
+\RaggedLeftRightskip=\skip65
+\RaggedRightRightskip=\skip66
+\CenteringParfillskip=\skip67
+\RaggedLeftParfillskip=\skip68
+\RaggedRightParfillskip=\skip69
+\JustifyingParfillskip=\skip70
+\CenteringParindent=\skip71
+\RaggedLeftParindent=\skip72
+\RaggedRightParindent=\skip73
+\JustifyingParindent=\skip74
+)
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/n' will be
+(Font)              scaled to size 12.29996pt on input line 126.
+
+(fastpass-final-proposol.aux
+
+LaTeX Warning: Label `fig:Explore Page' multiply defined.
+
+
+LaTeX Warning: Label `fig:Parking Detail Page' multiply defined.
+
+
+LaTeX Warning: Label `fig:x1' multiply defined.
+
+)
+\openout1 = `fastpass-final-proposol.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for T3/cmr/m/n on input line 126.
+LaTeX Font Info:    Trying to load font information for T3+cmr on input line 12
+6.
+ (C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/tipa\t3cmr.fd
+File: t3cmr.fd 2001/12/31 TIPA font definitions
+)
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(113.81102pt, 426.79135pt, 56.9055pt)
+* v-part:(T,H,B)=(85.35826pt, 702.78308pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=433.62pt
+* \textheight=712.49861pt
+* \oddsidemargin=36.135pt
+* \evensidemargin=41.54103pt
+* \topmargin=-22.76228pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring ON on input line 126.
+(fastpass-final-proposol.out) (fastpass-final-proposol.out)
+\@outlinefile=\write3
+\openout3 = `fastpass-final-proposol.out'.
+
+\thai@year=\count338
+File: logo02.jpg Graphic file (type bmp)
+<logo02.jpg>
+ [1
+
+
+]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 138
+.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 138
+.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 13
+8.
+
+(C:\Users\burin\AppData\Local\Programs\MiKTeX\tex/latex/base\ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
+)
+Underfull \hbox (badness 10000) in alignment at lines 138--138
+[] [] 
+ []
+
+[2]
+
+Package hyperref Warning: bookmark level for unknown chapterx defaults to 0.
+
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/b/n' will be
+(Font)              scaled to size 12.29996pt on input line 143.
+
+Underfull \hbox (badness 10000) in alignment at lines 160--162
+[][] 
+ []
+
+[2]
+\thai@year=\count339
+\thai@year=\count340
+\thai@year=\count341
+\thai@year=\count342
+\thai@year=\count343
+\thai@year=\count344
+\thai@year=\count345
+\thai@year=\count346
+\thai@year=\count347
+\thai@year=\count348
+\thai@year=\count349
+\thai@year=\count350
+
+Underfull \hbox (badness 10000) in paragraph at lines 174--176
+\TU/THSarabunNew(0)/m/n/10 ที่จอดรถ เนื่องจากขาดข้อมูลสถานะที่จอดรถที่ชัดเจนและ
+ระบบจัดการที่ตอบสนองได้อย่างรวดเร็ว ส่งผลให้เสียเวลาและสร้างความไม่
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 174--176
+\TU/THSarabunNew(0)/m/n/10 สะดวกในการเข้าใช้พื้นที่ โครงงานนี้นำเสนอระบบศูนย์กล
+างจัดการที่จอดรถอัจฉริยะ FastPass ซึ่งออกแบบมาเพื่อให้การค้นหา ตรวจ
+ []
+
+
+Underfull \hbox (badness 1748) in paragraph at lines 174--176
+\TU/THSarabunNew(0)/m/n/10 สอบสถานะที่จอดรถแบบเรียลไทม์ และการจองพื้นที่เป็นไปอ
+ย่างง่ายและทันที ระบบรองรับการขยายตัวและสามารถเชื่อมต่อกับบริการ
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 178--182
+[][] 
+ []
+
+[3]
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/n' will be
+(Font)              scaled to size 14.75995pt on input line 191.
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/b/n' will be
+(Font)              scaled to size 14.75995pt on input line 191.
+ [4
+
+] (fastpass-final-proposol.toc
+\thai@year=\count351
+ [5
+
+] [6] [7])
+\tf@toc=\write4
+\openout4 = `fastpass-final-proposol.toc'.
+
+ [8]
+(fastpass-final-proposol.lot
+\thai@year=\count352
+)
+\tf@lot=\write5
+\openout5 = `fastpass-final-proposol.lot'.
+
+ [9
+
+] (fastpass-final-proposol.lof
+\thai@year=\count353
+\thai@year=\count354
+\thai@year=\count355
+\thai@year=\count356
+\thai@year=\count357
+\thai@year=\count358
+\thai@year=\count359
+\thai@year=\count360
+\thai@year=\count361
+\thai@year=\count362
+\thai@year=\count363
+\thai@year=\count364
+\thai@year=\count365
+\thai@year=\count366
+\thai@year=\count367
+\thai@year=\count368
+\thai@year=\count369
+\thai@year=\count370
+\thai@year=\count371
+\thai@year=\count372
+\thai@year=\count373
+\thai@year=\count374
+\thai@year=\count375
+\thai@year=\count376
+\thai@year=\count377
+\thai@year=\count378
+\thai@year=\count379
+\thai@year=\count380
+\thai@year=\count381
+\thai@year=\count382
+\thai@year=\count383
+\thai@year=\count384
+\thai@year=\count385
+\thai@year=\count386
+\thai@year=\count387
+\thai@year=\count388
+\thai@year=\count389
+\thai@year=\count390
+\thai@year=\count391
+\thai@year=\count392
+\thai@year=\count393
+\thai@year=\count394
+)
+\tf@lof=\write6
+\openout6 = `fastpass-final-proposol.lof'.
+
+ [10
+
+]
+Overfull \hbox (1.72173pt too wide) in paragraph at lines 210--210
+[]|\TU/THSarabunNew(0)/b/n/10 SYMBOL| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 212--213
+[]|\TU/THSarabunNew(0)/m/n/10 jobs/
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--214
+[]|\TU/THSarabunNew(0)/m/n/10 jobs/
+ []
+
+[11
+
+]
+Overfull \hbox (2.38101pt too wide) in paragraph at lines 222--226
+[]  
+ []
+
+[12
+
+]
+บทที่ 1.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern -9.84pt
+(hyperref)                removed on input line 235.
+
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/n' will be
+(Font)              scaled to size 17.71193pt on input line 235.
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/b/n' will be
+(Font)              scaled to size 17.71193pt on input line 235.
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/it' will be
+(Font)              scaled to size 12.29996pt on input line 237.
+
+Underfull \hbox (badness 10000) in paragraph at lines 240--242
+[]\TU/THSarabunNew(0)/m/n/10 เนื่องจากปัจจุบันในสังคมมีการใช้รถยนต์ในการโดยสารจ
+ำนวนมาก ผู้คนอาจต้องเจอกับปัญหาคือการเสียเวลาในการหาที่จอด
+ []
+
+
+Underfull \hbox (badness 3250) in paragraph at lines 240--242
+\TU/THSarabunNew(0)/m/n/10 ความไม่แน่นอนว่าจะมีที่จอดรถหรือไม่ ทำก่อให้เกิดความ
+ไม่สบายใจตั้งแต่ก่อนออกจากบ้านหรือระหว่างเดินทาง คนที่ใช้รถยนต์มีความ
+ []
+
+
+Underfull \hbox (badness 2368) in paragraph at lines 240--242
+\TU/THSarabunNew(0)/m/n/10 สบาย นอกจากนี้ยังมีปัญหาที่บุคคลภายนอกเข้ามาใช้พื้นท
+ี่จอดร่วมกันโดยไม่มีการแบ่งโซนชัดเจน ส่วนใหญ่มักต้องการที่จอดใกล้อาคาร
+ []
+
+
+Overfull \hbox (0.9498pt too wide) in paragraph at lines 240--242
+\TU/THSarabunNew(0)/m/n/10 เพื่อความสะดวก แต่เมื่อไม่มีการจัดการที่ดีทำให้เกิดก
+ารแย่งพื้นที่ระหว่างบุคคลภายนอกและพนักงานประจำและกีดขวางทางเดินรถ นอก-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 243--244
+[]\TU/THSarabunNew(0)/m/n/10 จากที่กล่าวมาข้างต้น กลุ่มของพวกเราจึงเกิดแนวคิดพั
+ฒนาระบบที่จอดรถแบบเรียลไทม์และปรับปรุงระบบมอบสิทธิพิเศษแก่ผู้
+ []
+
+
+Underfull \hbox (badness 3769) in paragraph at lines 260--261
+[]\TU/THSarabunNew(0)/m/n/10 เพื่อพัฒนาระบบซอฟต์แวร์ที่รองรับการใช้งานในรูปแบบห
+ลายผู้ใช้ ผู้ดูแลระบบสามารถให้สิทธิ์ในการจัดการการเชิญผู้มาเยี่ยมชม
+ []
+
+
+Underfull \hbox (badness 2772) in paragraph at lines 261--262
+[]\TU/THSarabunNew(0)/m/n/10 เพื่อพัฒนาเว็บแอปพลิเคชันสำหรับนำมาใช้เป็นตัวกลางใ
+นการใช้งานปัญญาประดิษฐ์ เป็นชุมชนและตัวช่วยด้านการพัฒนาตนเอง
+ []
+
+[1
+
+]
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/b/n' will be
+(Font)              scaled to size 13.52995pt on input line 265.
+
+Underfull \hbox (badness 1881) in paragraph at lines 266--269
+[]\TU/THSarabunNew(0)/m/n/10 สำหรับผู้ใช้งาน (User) ระบบจะเพิ่มความสะดวกในการใช
+้งานสำหรับผู้มาติดต่อ โดยระบบนี้สามารถค้นหาที่จอดรถที่ว่างและ
+ []
+
+File: ./Section 1/Step Go In.jpg Graphic file (type bmp)
+<./Section 1/Step Go In.jpg>
+[2
+
+]
+File: ./Section 1/Stamp System.jpg Graphic file (type bmp)
+<./Section 1/Stamp System.jpg>
+
+Overfull \hbox (0.92819pt too wide) in paragraph at lines 307--308
+[]\TU/THSarabunNew(0)/m/n/10 ฟีเจอร์สำหรับเข้าร่วมในงาน หรือกิจกรรมต่างๆ และเข้
+าร่วมในงานเสร็จสิ้น หรือทำเงื่อนไขครบถูกต้อง ผู้เข้าร่วมได้รับ Stamp(โดย
+ []
+
+[3
+
+]
+File: ./Section 1/Step Go Out.jpg Graphic file (type bmp)
+<./Section 1/Step Go Out.jpg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 334--335
+[]\TU/THSarabunNew(0)/m/n/10 ผู้ใช้ประเภทนี้คือบุคคลทั่วไปที่ต้องการเข้ามาใช้บร
+ิการที่จอดรถ โดยไม่ใช่บุคลากรภายในองค์กรหรือผู้ที่ได้รับเชิญล่วงหน้า ไม่
+ []
+
+
+Underfull \hbox (badness 2073) in paragraph at lines 334--335
+\TU/THSarabunNew(0)/m/n/10 สามารถจองล่วงหน้าได้ หากต้องการเข้าจอดจะต้องใช้บริกา
+รตู้ kiosk เพื่อรับสลิปถึงจะเข้าใช้บริการได้ ในกลุ่มผู้ใช้งานนี้อาจจะมีค่าใช้
+ []
+
+[4
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 340--341
+[]\TU/THSarabunNew(0)/m/n/10 ผู้ใช้ประเภทนี้หมายถึงบุคลากรภายในองค์กรที่มีสิทธิ
+์การใช้งานระบบจอดรถโดยตรง ซึ่งจะมีการจำกัดพื้นที่เฉพาะไว้ให้สำหรับ
+ []
+
+
+Underfull \hbox (badness 5985) in paragraph at lines 340--341
+\TU/THSarabunNew(0)/m/n/10 กลุ่มนี้แล้ว ตามระยะเวลาการทำงานที่กำหนดกับองค์กรเอา
+ไว้ และกลุ่มผู้ใช้นี้สามารถตรวจสอบสถานะการจอดรถและแผนที่แบบเรียล
+ []
+
+
+Underfull \hbox (badness 6268) in paragraph at lines 343--344
+[]\TU/THSarabunNew(0)/m/n/10 กลุ่มนี้หมายถึงผู้ที่ได้รับอนุญาตให้ใช้ที่จอดรถชั่
+วคราวตามคำเชิญขององค์กร ลักษณะการใช้งานใกล้เคียงกับ staff โดยระบบ
+ []
+
+
+Underfull \hbox (badness 2521) in paragraph at lines 343--344
+\TU/THSarabunNew(0)/m/n/10 จะบันทึกข้อมูลไว้ล่วงหน้า ทำให้ไม่ต้องทำรายการที่ตู้
+กดอัตโนมัติ ไม้กั้นจะเปิดโดยอัตโนมัติ และระบบปรับสถานะการจอดรถเช่นเดียว
+ []
+
+[5]
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/n' will be
+(Font)              scaled to size 13.52995pt on input line 369.
+ [6
+
+] [7
+
+]
+File: ./Section 1/Gantt chart 1.png Graphic file (type bmp)
+<./Section 1/Gantt chart 1.png>
+File: ./Section 1/Gantt chart 2.png Graphic file (type bmp)
+<./Section 1/Gantt chart 2.png>
+File: ./Section 1/Gantt chart 3.png Graphic file (type bmp)
+<./Section 1/Gantt chart 3.png>
+ [8
+
+] [9]
+บทที่ 2.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern -9.84pt
+(hyperref)                removed on input line 514.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 520--521
+[]\TU/THSarabunNew(0)/m/n/10 จากการสัมภาษณ์แบบตัวต่อตัวและแบบสอบถามเห็นได้ว่าระ
+บบที่มีอยู่อาจจะยังไม่สามารถตอบโจทย์การใช้งานที่ครอบคลุมกลุ่ม
+ []
+
+
+Underfull \hbox (badness 5175) in paragraph at lines 529--530
+[]\TU/THSarabunNew(0)/m/n/10 คือโครงสร้างพื้นฐานที่ช่วยจัดการการสื่อสารระหว่าง 
+microservices โดยแยกการทำงานด้านเครือข่ายและการทำงานร่วมกัน
+ []
+
+[10
+
+]
+Underfull \hbox (badness 1152) in paragraph at lines 540--542
+\TU/THSarabunNew(0)/m/n/10 สามารถนำบัตรไปแสตมป์ที่ร้านค้าเพื่อรับสิทธิ์ลดค่าจอด
+ วิธีนี้ได้รับความนิยมและเป็นที่คุ้นเคยของผู้ใช้ แต่ยังเป็นระบบแบบออฟไลน์ ที่
+ []
+
+
+Underfull \hbox (badness 4995) in paragraph at lines 543--544
+[]\TU/THSarabunNew(0)/m/n/10 จากการสำรวจสิ่งที่มีอยู่จริงพวกเราจึงเห็นได้ว่าแม้
+ระบบต่าง ๆ จะช่วยให้ผู้ใช้สะดวกขึ้น แต่ยังไม่สามารถรวมความสามารถที่
+ []
+
+[11
+
+]
+บทที่ 3.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern -9.84pt
+(hyperref)                removed on input line 550.
+
+
+Overfull \hbox (5.52834pt too wide) in paragraph at lines 559--564
+[]\TU/THSarabunNew(0)/m/n/10 [เติมข้อมูล]โพสต์คอมเมนต์ ซีดาน กิฟท์ เคสกลาสฟยอร์
+ดหลวงพี่อยุติธรรม เบิร์นเยอร์บีรา บูมวิลเลจ ฟลุครูบิกอุปสงค์สะบึมส์ภควัท
+ []
+
+[12
+
+] [13
+
+]
+File: ./Diagram/FastPass Diagram-Ues Case _การจอง.pdf Graphic file (type pdf)
+<use ./Diagram/FastPass Diagram-Ues Case _การจอง.pdf>
+File: ./Diagram/FastPass Diagram-Use Case _ระบบจัดการส่วนกลาง.pdf Graphic file 
+(type pdf)
+<use ./Diagram/FastPass Diagram-Use Case _ระบบจัดการส่วนกลาง.pdf>
+ [14
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 643--682
+ [][] 
+ []
+
+
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 689--727
+ [][] 
+ []
+
+
+Underfull \hbox (badness 2073) in paragraph at lines 747--748
+[]|\TU/THSarabunNew(0)/m/n/10 ผู้ใช้งานต้องมีสถานะการจอดรถอยู่ในระบบ Check-in แ
+ล้ว และกำลังเข้าร่วมบริการร้านค้าหรือ
+ []
+
+
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 739--774
+ [][] 
+ []
+
+[15
+
+] [16]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 784--818
+ [][] 
+ []
+
+
+Underfull \hbox (badness 1708) in paragraph at lines 855--856
+[]|\TU/THSarabunNew(0)/m/n/10 รายการช่องจอดรถโปรดของผู้ใช้งานได้รับการอัปเดต บั
+นทึกเป็นรายการบันทึก / เลิกบันทึกเป็น
+ []
+
+
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 826--859
+ [][] 
+ []
+
+[17
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 870--910
+ [][] 
+ []
+
+[18
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 922--972
+ [][] 
+ []
+
+[19
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 983--1028
+ [][] 
+ []
+
+[20
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 1038--1083
+ [][] 
+ []
+
+[21
+
+]
+Underfull \hbox (badness 2261) in paragraph at lines 1112--1113
+[]\TU/THSarabunNew(0)/m/n/10 ระบบแสดงหน้าต่างยืนยัน และขอให้ระบุเหตุผลในการสั่ง
+การ เช่น ป้ายทะเบียนอ่านไม่ออก,
+ []
+
+
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 1095--1132
+ [][] 
+ []
+
+[22
+
+]
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 1140--1183
+ [][] 
+ []
+
+[23
+
+]
+Underfull \hbox (badness 1968) in paragraph at lines 1201--1202
+[]|\TU/THSarabunNew(0)/m/n/10 เพื่อลงทะเบียนและมอบสิทธิ์การเข้าจอดรถชั่วคราวให้
+กับบุคคลภายนอก (Guest) ที่มาติดต่องาน
+ []
+
+
+Underfull \hbox (badness 3657) in paragraph at lines 1209--1210
+[]\TU/THSarabunNew(0)/m/n/10 เจ้าหน้าที่กรอกข้อมูลของ Guest (เช่น ชื่อ-นามสกุล,
+ เบอร์โทรศัพท์, ทะเบียนรถ, และ
+ []
+
+
+Overfull \hbox (2.94495pt too wide) in paragraph at lines 1195--1239
+ [][] 
+ []
+
+[24
+
+]
+File: ./Diagram/FastPass Diagram-System Architecture.pdf Graphic file (type pdf
+)
+<use ./Diagram/FastPass Diagram-System Architecture.pdf>
+ [25
+
+]
+File: ./Sequence Diagarm/Book Parking(edit).png Graphic file (type bmp)
+<./Sequence Diagarm/Book Parking(edit).png>
+File: ./Sequence Diagarm/Show Booking Details (sub).png Graphic file (type bmp)
+
+<./Sequence Diagarm/Show Booking Details (sub).png>
+ [26
+
+] [27]
+File: ./Sequence Diagarm/Notifications.png Graphic file (type bmp)
+<./Sequence Diagarm/Notifications.png>
+ [28
+
+]
+File: ./Sequence Diagarm/Specific Notifications (sub).png Graphic file (type bm
+p)
+<./Sequence Diagarm/Specific Notifications (sub).png>
+ [29
+
+]
+File: ./Sequence Diagarm/Parking Operation.png Graphic file (type bmp)
+<./Sequence Diagarm/Parking Operation.png>
+File: ./Sequence Diagarm/Record Discount.png Graphic file (type bmp)
+<./Sequence Diagarm/Record Discount.png>
+ [30
+
+]
+File: ./Sequence Diagarm/Calculate Free Hours (sub).png Graphic file (type bmp)
+
+<./Sequence Diagarm/Calculate Free Hours (sub).png>
+ [31] [32]
+File: ./Sequence Diagarm/View Parking Status (edit).png Graphic file (type bmp)
+
+<./Sequence Diagarm/View Parking Status (edit).png>
+File: ./Sequence Diagarm/Report Slot Count(sub).png Graphic file (type bmp)
+<./Sequence Diagarm/Report Slot Count(sub).png>
+ [33
+
+]
+File: ./Sequence Diagarm/Manage Favorites(edit).png Graphic file (type bmp)
+<./Sequence Diagarm/Manage Favorites(edit).png>
+ [34]
+File: ./Sequence Diagarm/Admin/Configure Parking System.png Graphic file (type 
+bmp)
+<./Sequence Diagarm/Admin/Configure Parking System.png>
+ [35]
+File: ./Sequence Diagarm/Admin/View Parking Report.png Graphic file (type bmp)
+<./Sequence Diagarm/Admin/View Parking Report.png>
+ [36] [37]
+File: ./Sequence Diagarm/Admin/Control Barrier Gate.png Graphic file (type bmp)
+
+<./Sequence Diagarm/Admin/Control Barrier Gate.png>
+ [38
+
+]
+File: ./Sequence Diagarm/Admin/Manage Parking Slot Status.png Graphic file (typ
+e bmp)
+<./Sequence Diagarm/Admin/Manage Parking Slot Status.png>
+
+[39
+
+]
+File: ./Sequence Diagarm/Admin/Invite Visitor.png Graphic file (type bmp)
+<./Sequence Diagarm/Admin/Invite Visitor.png>
+ [40
+
+]
+File: ./Sequence Diagarm/Admin/Mange User Permissions.png Graphic file (type bm
+p)
+<./Sequence Diagarm/Admin/Mange User Permissions.png>
+ [41
+
+]
+File: ./Section 2/Explore Page.png Graphic file (type bmp)
+<./Section 2/Explore Page.png>
+File: ./Section 2/Reserve Location Page.png Graphic file (type bmp)
+<./Section 2/Reserve Location Page.png>
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+[42
+
+] [43]
+File: ./Section 2/Bookmark Page.png Graphic file (type bmp)
+<./Section 2/Bookmark Page.png>
+File: ./Section 2/History Page.png Graphic file (type bmp)
+<./Section 2/History Page.png>
+ [44
+
+]
+File: ./Section 2/Profile Page.png Graphic file (type bmp)
+<./Section 2/Profile Page.png>
+File: ./Section 2/Dashboard.png Graphic file (type bmp)
+<./Section 2/Dashboard.png>
+ [45
+
+]
+File: ./Section 2/Real-time system status.png Graphic file (type bmp)
+<./Section 2/Real-time system status.png>
+File: ./Section 2/Parking management system.png Graphic file (type bmp)
+<./Section 2/Parking management system.png>
+ [46
+
+]
+File: ./Section 2/User management system.png Graphic file (type bmp)
+<./Section 2/User management system.png>
+File: ./Section 2/User management system.png Graphic file (type bmp)
+<./Section 2/User management system.png>
+ [47
+
+]
+Overfull \hbox (21.8785pt too wide) in paragraph at lines 1762--1763
+[]\TU/THSarabunNew(0)/m/n/10 ในส่วนของ Architectural Design กลุ่มของพวกเราได้ทำ
+การออกแบบสถาปัตยกรรมระบบโดยใช้หลักการ Microservices Architecture
+ []
+
+File: ./Section 3/Parking Map Page.png Graphic file (type bmp)
+<./Section 3/Parking Map Page.png>
+[48
+
+]
+File: ./Section 3/Parking Detail Page.png Graphic file (type bmp)
+<./Section 3/Parking Detail Page.png>
+File: ./Section 3/Parking Detail Page.png Graphic file (type bmp)
+<./Section 3/Parking Detail Page.png>
+ [49
+
+]
+File: ./Section 3/Reservation Page.png Graphic file (type bmp)
+<./Section 3/Reservation Page.png>
+ [50
+
+]
+File: ./Section 3/Data Simulation Page.png Graphic file (type bmp)
+<./Section 3/Data Simulation Page.png>
+
+Underfull \hbox (badness 2302) in paragraph at lines 1829--1830
+\TU/THSarabunNew(0)/m/n/10 เพื่อจำลองสถานการณ์ต่างๆ เช่น การจำลองสถานะช่องจอดเต
+็ม, การจำลองตารางเวลาเปิด-ปิดของตึก, และการจำลองการส่งข้อมูล
+ []
+
+[51
+
+] [52
+
+]
+บทที่ 4.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern -9.84pt
+(hyperref)                removed on input line 1895.
+
+
+LaTeX Warning: Citation `hypersense' on page 53 undefined on input line 1901.
+
+
+LaTeX Warning: Citation `hypersense' on page 53 undefined on input line 1901.
+
+
+LaTeX Warning: Citation `bworld' on page 53 undefined on input line 1901.
+
+[53
+
+]
+บทที่ 5.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern -9.84pt
+(hyperref)                removed on input line 1913.
+
+No file fastpass-final-proposol.bbl.
+[54
+
+]
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/m/n' will be
+(Font)              scaled to size 21.25432pt on input line 1956.
+LaTeX Font Info:    Font shape `TU/THSarabunNew(0)/b/n' will be
+(Font)              scaled to size 21.25432pt on input line 1956.
+ [55]
+
+Package hyperref Warning: bookmark level for unknown apdx defaults to 0.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \hskip 12.29996pt
+(hyperref)                replaced by space on input line 1956.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1957--1958
+
+ []
+
+
+LaTeX Warning: Citation `norros95' on page 56 undefined on input line 1972.
+
+
+LaTeX Warning: Citation `kim01' on page 56 undefined on input line 1979.
+
+
+LaTeX Warning: Citation `eun01' on page 56 undefined on input line 2018.
+
+[56] [57]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \hskip 12.29996pt
+(hyperref)                replaced by space on input line 2030.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2031--2032
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2048--2049
+
+ []
+
+
+LaTeX Warning: Citation `eun01' on page 58 undefined on input line 2054.
+
+[58] (fastpass-final-proposol.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `fastpass-final-proposol.out' has not changed
+.
+(rerunfilecheck)             Checksum: F3974AE33144E96F3FDD32913FBBA85B;42804.
+ ) 
+Here is how much of TeX's memory you used:
+ 19056 strings out of 402987
+ 359832 string characters out of 5448524
+ 867129 words of memory out of 5000000
+ 47479 multiletter control sequences out of 15000+600000
+ 630394 words of font info for 89 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 102i,12n,105p,1842b,561s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on fastpass-final-proposol.pdf (71 pages).

@@ -1,0 +1,174 @@
+\xpg@aux {}{thai}
+\contentsline {chapterx}{\mdseries ABSTRACT}{ii}{Doc-Start}%
+\contentsline {chapterx}{\mdseries บทคัดย่อ}{iii}{Doc-Start}%
+\contentsline {chapterx}{\mdseries กิตติกรรมประกาศ}{iv}{Doc-Start}%
+\contentsline {chapterx}{\mdseries สารบัญ}{v}{Doc-Start}%
+\contentsline {chapterx}{\mdseries สารบัญตาราง}{ix}{Doc-Start}%
+\contentsline {chapterx}{\mdseries สารบัญรูปภาพ}{x}{Doc-Start}%
+\contentsline {chapterx}{\mdseries สารบัญสัญลักษณ์}{xi}{Doc-Start}%
+\contentsline {chapterx}{\mdseries สารบัญคำศัพท์ทางเทคนิคและคำย่อ}{xii}{Doc-Start}%
+\contentsline {chapter}{\normalsize \bf \MakeUppercase []{บทที่ {\numberline {1}\hskip -0.8em บทนำ}}}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}ที่มาและความสำคัญ}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}วัตถุประสงค์}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}ขอบเขตของโครงงาน}{2}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}การแก้ปัญหา}{2}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}ฟีเจอร์}{2}{subsection.1.3.2}%
+\contentsline {subsubsection}{\numberline {1.3.2.1}View Parking Map}{2}{subsubsection.1.3.2.1}%
+\contentsline {subsubsection}{\numberline {1.3.2.2}Register / Login}{2}{subsubsection.1.3.2.2}%
+\contentsline {subsubsection}{\numberline {1.3.2.3}Reserve Parking}{2}{subsubsection.1.3.2.3}%
+\contentsline {subsubsection}{\numberline {1.3.2.4}Check-in Parking}{3}{subsubsection.1.3.2.4}%
+\contentsline {subsubsection}{\numberline {1.3.2.5}Received Stamp}{3}{subsubsection.1.3.2.5}%
+\contentsline {subsubsection}{\numberline {1.3.2.6}Update Stamp}{3}{subsubsection.1.3.2.6}%
+\contentsline {subsubsection}{\numberline {1.3.2.7}Pay Parking Bill}{4}{subsubsection.1.3.2.7}%
+\contentsline {subsubsection}{\numberline {1.3.2.8}Check-out Parking}{4}{subsubsection.1.3.2.8}%
+\contentsline {subsection}{\numberline {1.3.3}ผู้ใช้งาน}{4}{subsection.1.3.3}%
+\contentsline {subsubsection}{\numberline {1.3.3.1}ผู้ใช้งานภายนอกที่ต้องการจอดรถ ( Guest )}{4}{subsubsection.1.3.3.1}%
+\contentsline {subsubsection}{\numberline {1.3.3.2}ผู้ใช้งานที่ลงทะเบียนเข้าสู่ระบบ ( User )}{5}{subsubsection.1.3.3.2}%
+\contentsline {subsubsection}{\numberline {1.3.3.3}ผู้ใช้ที่ใช้ที่จอดรถในองค์กรนั่นๆ ( Staff )}{5}{subsubsection.1.3.3.3}%
+\contentsline {subsubsection}{\numberline {1.3.3.4}แขกผู้ได้รับเชิญ ( Visitor )}{5}{subsubsection.1.3.3.4}%
+\contentsline {subsubsection}{\numberline {1.3.3.5}ผู้ที่มีส่วนร่วมกับการจัดการที่จอดรถ ( Check-Admin )}{5}{subsubsection.1.3.3.5}%
+\contentsline {subsubsection}{\numberline {1.3.3.6}ผู้จัดงานที่ต้องการควบคุมเกี่ยวกับสิทธิ์จอดรถของผู้เข้าร่วมงาน (invite-admin)}{5}{subsubsection.1.3.3.6}%
+\contentsline {subsubsection}{\numberline {1.3.3.7}ผู้ดูแลระบบ (Admin)}{5}{subsubsection.1.3.3.7}%
+\contentsline {subsubsection}{\numberline {1.3.3.8}ผู้ดูแลระบบขั้นสูง (Super Admin)}{5}{subsubsection.1.3.3.8}%
+\contentsline {subsection}{\numberline {1.3.4}Operating Systems}{5}{subsection.1.3.4}%
+\contentsline {subsubsection}{\numberline {1.3.4.1}\textnormal {Windows}}{5}{subsubsection.1.3.4.1}%
+\contentsline {subsubsection}{\numberline {1.3.4.2}\textnormal {MacOS}}{5}{subsubsection.1.3.4.2}%
+\contentsline {subsubsection}{\numberline {1.3.4.3}\textnormal {Android}}{5}{subsubsection.1.3.4.3}%
+\contentsline {subsubsection}{\numberline {1.3.4.4}\textnormal {IOS}}{5}{subsubsection.1.3.4.4}%
+\contentsline {section}{\numberline {1.4}การแยกย่อยงาน และแผนการดำเนินงาน}{6}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}\textnormal {เลือกและศึกษาหัวข้อ Senior Project}}{6}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}\textnormal {จัดทำ Idea Document}}{6}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}\textnormal {จัดทำ Detailed Proposal}}{6}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}\textnormal {จัดทำ Detailed Proposal Final}}{6}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}\textnormal {เตรียมการนำเสนอโครงงานภาคการศึกษาที่ 1}}{6}{subsection.1.4.5}%
+\contentsline {subsection}{\numberline {1.4.6}\textnormal {นำเสนอโครงงานภาคการศึกษาที่ 1}}{6}{subsection.1.4.6}%
+\contentsline {subsection}{\numberline {1.4.7}\textnormal {จัดทำรายงานฉบับสมบูรณ์}}{6}{subsection.1.4.7}%
+\contentsline {subsection}{\numberline {1.4.8}\textnormal {เตรียมการนำเสนอโครงงานภาคการศึกษาที่ 2}}{6}{subsection.1.4.8}%
+\contentsline {subsection}{\numberline {1.4.9}\textnormal {นำเสนอโครงงานภาคการศึกษาที่ 2}}{6}{subsection.1.4.9}%
+\contentsline {subsection}{\numberline {1.4.10}\textnormal {ศึกษาเทคโนโลยีและเครื่องมือที่จำเป็น}}{6}{subsection.1.4.10}%
+\contentsline {subsubsection}{\numberline {1.4.10.1}\textnormal {ศึกษา Ionic และ Angular สำหรับ Frontend}}{6}{subsubsection.1.4.10.1}%
+\contentsline {subsubsection}{\numberline {1.4.10.2}\textnormal {ศึกษา Nest.js และ Supabase สำหรับ Backend}}{6}{subsubsection.1.4.10.2}%
+\contentsline {subsubsection}{\numberline {1.4.10.3}\textnormal {ศึกษา Docker สำหรับการ Deploy}}{6}{subsubsection.1.4.10.3}%
+\contentsline {subsection}{\numberline {1.4.11}\textnormal {วิเคราะห์และออกแบบระบบ}}{6}{subsection.1.4.11}%
+\contentsline {subsubsection}{\numberline {1.4.11.1}\textnormal {จัดทำ Use case Diagram และ Sequence Diagram}}{6}{subsubsection.1.4.11.1}%
+\contentsline {subsubsection}{\numberline {1.4.11.2}\textnormal {ออกแบบ Functional Requirement}}{6}{subsubsection.1.4.11.2}%
+\contentsline {subsubsection}{\numberline {1.4.11.3}\textnormal {ออกแบบ ER Diagram และโครงสร้างฐานข้อมูล}}{6}{subsubsection.1.4.11.3}%
+\contentsline {subsection}{\numberline {1.4.12}\textnormal {พัฒนา Backend}}{6}{subsection.1.4.12}%
+\contentsline {subsubsection}{\numberline {1.4.12.1}\textnormal {พัฒนา Backend}}{6}{subsubsection.1.4.12.1}%
+\contentsline {subsubsection}{\numberline {1.4.12.2}\textnormal {สร้าง GraphQL API}}{6}{subsubsection.1.4.12.2}%
+\contentsline {subsubsection}{\numberline {1.4.12.3}\textnormal {เชื่อมต่อ Supabase (Database และ Authentication)}}{6}{subsubsection.1.4.12.3}%
+\contentsline {subsubsection}{\numberline {1.4.12.4}\textnormal {สร้างระบบจัดการข้อมูล (ผู้ใช้, ช่องจอด, ประวัติการเข้า-ออก)}}{6}{subsubsection.1.4.12.4}%
+\contentsline {subsection}{\numberline {1.4.13}\textnormal {พัฒนา Frontend}}{6}{subsection.1.4.13}%
+\contentsline {subsubsection}{\numberline {1.4.13.1}\textnormal {ออกแบบ User Interface ด้วย Figma}}{6}{subsubsection.1.4.13.1}%
+\contentsline {subsubsection}{\numberline {1.4.13.2}\textnormal {พัฒนา Mobile Application ด้วย Ionic + Angular}}{6}{subsubsection.1.4.13.2}%
+\contentsline {subsubsection}{\numberline {1.4.13.3}\textnormal {เชื่อมต่อกับ Backend ผ่าน API)}}{6}{subsubsection.1.4.13.3}%
+\contentsline {subsection}{\numberline {1.4.14}\textnormal {สร้าง Prototype ของระบบ}}{7}{subsection.1.4.14}%
+\contentsline {subsubsection}{\numberline {1.4.14.1}\textnormal {รวม Frontend + Backend + LPR Module}}{7}{subsubsection.1.4.14.1}%
+\contentsline {subsubsection}{\numberline {1.4.14.2}\textnormal {ทดสอบการทำงานเบื้องต้น}}{7}{subsubsection.1.4.14.2}%
+\contentsline {subsection}{\numberline {1.4.15}\textnormal {การทดสอบระบบ}}{7}{subsection.1.4.15}%
+\contentsline {subsubsection}{\numberline {1.4.15.1}\textnormal {สร้าง Test Cases}}{7}{subsubsection.1.4.15.1}%
+\contentsline {subsubsection}{\numberline {1.4.15.2}\textnormal {ทำ Unit Testing}}{7}{subsubsection.1.4.15.2}%
+\contentsline {subsubsection}{\numberline {1.4.15.3}\textnormal {Integration Testing}}{7}{subsubsection.1.4.15.3}%
+\contentsline {subsubsection}{\numberline {1.4.15.4}\textnormal {Usability Testing (ทดสอบกับผู้ใช้งานจริง)}}{7}{subsubsection.1.4.15.4}%
+\contentsline {subsection}{\numberline {1.4.16}\textnormal {Deploy ระบบ}}{7}{subsection.1.4.16}%
+\contentsline {subsubsection}{\numberline {1.4.16.1}\textnormal {ติดตั้งระบบด้วย Docker และ Supabase}}{7}{subsubsection.1.4.16.1}%
+\contentsline {subsubsection}{\numberline {1.4.16.2}\textnormal {ทดสอบระบบ Staging และ Production}}{7}{subsubsection.1.4.16.2}%
+\contentsline {subsection}{\numberline {1.4.17}\textnormal {จัดทำเอกสารประกอบโครงงาน}}{7}{subsection.1.4.17}%
+\contentsline {subsubsection}{\numberline {1.4.17.1}\textnormal {เอกสารคู่มือผู้ใช้}}{7}{subsubsection.1.4.17.1}%
+\contentsline {subsubsection}{\numberline {1.4.17.2}\textnormal {เอกสาร API Documentation}}{7}{subsubsection.1.4.17.2}%
+\contentsline {subsubsection}{\numberline {1.4.17.3}\textnormal {Integration Testing}}{7}{subsubsection.1.4.17.3}%
+\contentsline {subsubsection}{\numberline {1.4.17.4}\textnormal {Deployment Guide}}{7}{subsubsection.1.4.17.4}%
+\contentsline {section}{\numberline {1.5}ตารางการดำเนินงาน}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6} แผนการดำเนินงาน}{9}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}ผลการดำเนินงานในภาคการศึกษาที่ 1}{9}{subsection.1.6.1}%
+\contentsline {subsubsection}{\numberline {1.6.1.1}\textnormal {จัดทำรายงานความก้าวหน้าฉบับกลางภาค (บทที่ 1-3) ได้แก่}}{9}{subsubsection.1.6.1.1}%
+\contentsline {subsubsection}{\numberline {1.6.1.2}\textnormal {ออกแบบโครงสร้างของแอปพลิเคชัน}}{9}{subsubsection.1.6.1.2}%
+\contentsline {subsubsection}{\numberline {1.6.1.3}\textnormal {ออกแบบโครงสร้างฐานข้อมูล (Database Schema) และ ER-Diagram}}{9}{subsubsection.1.6.1.3}%
+\contentsline {subsection}{\numberline {1.6.2}ผลการดำเนินงานในภาคการศึกษาที่ 2}{9}{subsection.1.6.2}%
+\contentsline {subsubsection}{\numberline {1.6.2.1}\textnormal {จัดทำรายงานฉบับสมบูรณ์ (รวมบทที่ 1-5)}}{9}{subsubsection.1.6.2.1}%
+\contentsline {subsubsection}{\numberline {1.6.2.2}\textnormal {พัฒนาโมเดล Machine Learning สำหรับ Image Classification และ Volume Estimation สำเร็จ}}{9}{subsubsection.1.6.2.2}%
+\contentsline {subsubsection}{\numberline {1.6.2.3}\textnormal {พัฒนาโมเดล Chatbot เพื่อช่วยตอบคำถามผู้ใช้งาน/เจ้าหน้าที่}}{9}{subsubsection.1.6.2.3}%
+\contentsline {subsubsection}{\numberline {1.6.2.4}\textnormal {พัฒนาแอปพลิเคชัน (Front-end: Ionic + Angular / Back-end: Express js + Supabase)}}{9}{subsubsection.1.6.2.4}%
+\contentsline {subsubsection}{\numberline {1.6.2.5}\textnormal {ทดสอบการใช้งาน (Testing \& QA)}}{9}{subsubsection.1.6.2.5}%
+\contentsline {chapter}{\normalsize \bf \MakeUppercase []{บทที่ {\numberline {2}\hskip -0.8em ทฤษฎีความรู้และงานที่เกี่ยวข้อง}}}{10}{chapter.2}%
+\contentsline {section}{\numberline {2.1}ทฤษฎีที่เกี่ยวข้อง}{10}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Hexagonal Architecture}{10}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Event Sourcing}{10}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}CQRS (Command Query Responsibility Segregation)}{10}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Service Mesh}{10}{subsection.2.1.4}%
+\contentsline {section}{\numberline {2.2}ผลิตภัณฑ์ที่มีอยู่}{11}{section.2.2}%
+\contentsline {chapter}{\normalsize \bf \MakeUppercase []{บทที่ {\numberline {3}\hskip -0.8em วิธีการดำเนินงาน}}}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}การสำรวจความต้องการกับผู้ใช้}{12}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}การสัมภาษณ์เชิงคุณภาพแบบตัวต่อตัว}{12}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}ข้อกำหนดของระบบ}{13}{subsection.3.1.2}%
+\contentsline {subsubsection}{\numberline {3.1.2.1}Functional Requirements (FR)}{13}{subsubsection.3.1.2.1}%
+\contentsline {subsubsection}{\numberline {3.1.2.2}Non-Functional Requirements (NFR)}{13}{subsubsection.3.1.2.2}%
+\contentsline {section}{\numberline {3.2}ความสามารถของระบบ}{14}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Use Case Diagram}{14}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Use Case Narrative}{15}{subsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.1}การนำรถเข้าจอด}{15}{subsubsection.3.2.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2.2}การจองที่จอดรถ}{15}{subsubsection.3.2.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.3}บันทึกส่วนลดค่าจอดรถ}{16}{subsubsection.3.2.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.2.4}ดูสถานที่จอดรถ}{17}{subsubsection.3.2.2.4}%
+\contentsline {subsubsection}{\numberline {3.2.2.5}จัดการช่องจอดรถรายการโปรด}{17}{subsubsection.3.2.2.5}%
+\contentsline {subsubsection}{\numberline {3.2.2.6}ดูรายการแจ้งเตือน}{18}{subsubsection.3.2.2.6}%
+\contentsline {subsubsection}{\numberline {3.2.2.7}ดูรายงาน Report ของลานจอดรถ}{19}{subsubsection.3.2.2.7}%
+\contentsline {subsubsection}{\numberline {3.2.2.8}กำหนดค่าระบบจอดรถ}{20}{subsubsection.3.2.2.8}%
+\contentsline {subsubsection}{\numberline {3.2.2.9}จัดการสิทธิ์ผู้ใช้งาน}{21}{subsubsection.3.2.2.9}%
+\contentsline {subsubsection}{\numberline {3.2.2.10}ควบคุมไม้กั้นทางเข้า-ออก}{22}{subsubsection.3.2.2.10}%
+\contentsline {subsubsection}{\numberline {3.2.2.11}จัดการสถานะช่องจอดรถ}{23}{subsubsection.3.2.2.11}%
+\contentsline {subsubsection}{\numberline {3.2.2.12}มอบสิทธิ์ Visitor ให้ Guest}{24}{subsubsection.3.2.2.12}%
+\contentsline {section}{\numberline {3.3}สถาปัตยกรรมระบบ}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Sequence Diagram}{26}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}User Sequence Diagram}{26}{subsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.1.1}Book Parking Sequence Diagram}{26}{subsubsection.3.4.1.1}%
+\contentsline {subsubsection}{\numberline {3.4.1.2}Show Booking Details Sub Sequence Diagram}{27}{subsubsection.3.4.1.2}%
+\contentsline {subsubsection}{\numberline {3.4.1.3}Notifications Sequence Diagram}{28}{subsubsection.3.4.1.3}%
+\contentsline {subsubsection}{\numberline {3.4.1.4}Specific Notifications Sub Sequence Diagram}{29}{subsubsection.3.4.1.4}%
+\contentsline {subsubsection}{\numberline {3.4.1.5}Parking Operation Sequence Diagram}{30}{subsubsection.3.4.1.5}%
+\contentsline {subsubsection}{\numberline {3.4.1.6}Record Discount Sequence Diagram}{31}{subsubsection.3.4.1.6}%
+\contentsline {subsubsection}{\numberline {3.4.1.7}Calculate Free Hours Sub Sequence Diagram}{32}{subsubsection.3.4.1.7}%
+\contentsline {subsubsection}{\numberline {3.4.1.8}View Parking Status Sequence Diagram}{33}{subsubsection.3.4.1.8}%
+\contentsline {subsubsection}{\numberline {3.4.1.9}Report Slot Count Sub Sequence Diagram}{34}{subsubsection.3.4.1.9}%
+\contentsline {subsubsection}{\numberline {3.4.1.10}Manage Favorites Sequence Diagram}{35}{subsubsection.3.4.1.10}%
+\contentsline {subsection}{\numberline {3.4.2}Admin Sequence Diagram}{36}{subsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.2.1}Configure Parking System Sequence Diagram}{36}{subsubsection.3.4.2.1}%
+\contentsline {subsubsection}{\numberline {3.4.2.2}View Report Sequence Diagram}{37}{subsubsection.3.4.2.2}%
+\contentsline {subsubsection}{\numberline {3.4.2.3}Control Barrier Gate Sequence Diagram}{38}{subsubsection.3.4.2.3}%
+\contentsline {subsubsection}{\numberline {3.4.2.4}Manage Parking Slot Status Sequence Diagram}{39}{subsubsection.3.4.2.4}%
+\contentsline {subsubsection}{\numberline {3.4.2.5}Invite Guest (Visitor) Sequence Diagram}{40}{subsubsection.3.4.2.5}%
+\contentsline {subsubsection}{\numberline {3.4.2.6}Manage User Permissions Sequence Diagram}{41}{subsubsection.3.4.2.6}%
+\contentsline {section}{\numberline {3.5}Wireframe}{42}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}หน้าสำรวจ (Explore Page)}{42}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}หน้าการจอง (Reserve Location Page)}{42}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}หน้าบันทึกแล้ว (Bookmark Page)}{44}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {3.5.4}หน้าล่าสุด (History Page)}{44}{subsection.3.5.4}%
+\contentsline {subsection}{\numberline {3.5.5} หน้าโปรไฟล์ (Profile Page) }{45}{subsection.3.5.5}%
+\contentsline {subsection}{\numberline {3.5.6} หน้าจอหลักแอดมิน (Dashboard) }{45}{subsection.3.5.6}%
+\contentsline {subsection}{\numberline {3.5.7} หน้าระบบสถานะเรียลไทม์ (Real-time system status) }{46}{subsection.3.5.7}%
+\contentsline {subsection}{\numberline {3.5.8} หน้าระบบจัดการข้อมูลที่จอดรถ (Parking management system) }{46}{subsection.3.5.8}%
+\contentsline {subsection}{\numberline {3.5.9} หน้าระบบจัดการผู้ใช้ (User management system) }{47}{subsection.3.5.9}%
+\contentsline {subsection}{\numberline {3.5.10} หน้าขออนุญาตสิทธิ (Request permission) }{47}{subsection.3.5.10}%
+\contentsline {section}{\numberline {3.6}ความคืบหน้า และงานในอนาคต}{48}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1} ด้านการออกแบบระบบ }{48}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2} การพัฒนาส่วน Front-end }{48}{subsection.3.6.2}%
+\contentsline {subsubsection}{\numberline {3.6.2.1} Parking Map Page }{49}{subsubsection.3.6.2.1}%
+\contentsline {subsubsection}{\numberline {3.6.2.2} Parking Detail Page }{49}{subsubsection.3.6.2.2}%
+\contentsline {subsubsection}{\numberline {3.6.2.3} Reservation Page}{50}{subsubsection.3.6.2.3}%
+\contentsline {subsection}{\numberline {3.6.3} การจำลองข้อมูลและการทดสอบเบื้องต้น (Data Simulation) }{51}{subsection.3.6.3}%
+\contentsline {subsection}{\numberline {3.6.4} ความคืนหน้าเมื่อเปรียบเทียบกับแผนการดำเนินงาน }{51}{subsection.3.6.4}%
+\contentsline {subsection}{\numberline {3.6.5} แผนการดำเนินงานในภาคการศึกษาถัดไป }{52}{subsection.3.6.5}%
+\contentsline {subsubsection}{\numberline {3.6.5.1} Backend Development and Integration (เดือนที่ 1-2) }{52}{subsubsection.3.6.5.1}%
+\contentsline {subsubsection}{\numberline {3.6.5.2} Advanced Features Development (เดือนที่ 3) }{52}{subsubsection.3.6.5.2}%
+\contentsline {subsubsection}{\numberline {3.6.5.3} Testing and Deployment (เดือนที่ 4) }{52}{subsubsection.3.6.5.3}%
+\contentsline {chapter}{\normalsize \bf \MakeUppercase []{บทที่ {\numberline {4}\hskip -0.8em ผลการดำเนินงาน}}}{53}{chapter.4}%
+\contentsline {section}{\numberline {4.1}ประสิทฺธิภาพการทำงานของระบบ}{53}{section.4.1}%
+\contentsline {section}{\numberline {4.2}ความพึงพอใจการใช้งาน}{53}{section.4.2}%
+\contentsline {section}{\numberline {4.3}การวิเคราะห์ข้อมูลและผลการทดลอง}{53}{section.4.3}%
+\contentsline {chapter}{\normalsize \bf \MakeUppercase []{บทที่ {\numberline {5}\hskip -0.8em บทสรุป}}}{54}{chapter.5}%
+\contentsline {section}{\numberline {5.1}สรุปผลโครงงาน}{54}{section.5.1}%
+\contentsline {section}{\numberline {5.2}ปัญหาที่พบและการแก้ไข}{54}{section.5.2}%
+\contentsline {section}{\numberline {5.3}ข้อจำกัดและข้อเสนอแนะ}{54}{section.5.3}%
+\contentsline {chapter}{\mdseries \bf \MakeUppercase []{Appendix}}{55}{section.5.3}%
+\contentsline {apdx}{ก\hskip 1em ชื่อภาคผนวกที่ 1}{56}{section.5.3}%
+\contentsline {apdx}{ข\hskip 1em ชื่อภาคผนวกที่ 2}{58}{equation.1.5}%

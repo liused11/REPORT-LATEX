@@ -1,0 +1,2066 @@
+%%%%%% Run at command line, run
+%%%%%% xelatex grad-sample.tex 
+%%%%%% for a few times to generate the output pdf file
+\documentclass[12pt,oneside,openright,a4paper]{cpe-thai-project}
+\usepackage{indentfirst}
+\setlength{\parindent}{1cm}
+\usepackage{titlesec}
+\titlespacing*{\subsubsection}{0.5cm}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\usepackage{tabularx}
+
+\usepackage{tabularx}  % สำหรับตารางที่จัดความกว้างอัตโนมัติ
+\usepackage[table]{xcolor} % สำหรับใส่สีพื้นหลังตาราง
+
+\usepackage{polyglossia}
+\setdefaultlanguage{thai}
+\setotherlanguage{english}
+\newfontfamily\thaifont[Script=Thai,Scale=1.23]{TH Sarabun New}
+\defaultfontfeatures{Mapping=tex-text,Scale=1.23,LetterSpace=0.0}
+\setmainfont[Scale=1.23,LetterSpace=0,WordSpace=1.0,FakeStretch=1.0,Mapping=tex-text]{TH Sarabun New}
+\XeTeXlinebreaklocale "th"	
+\XeTeXlinebreakskip = 0pt plus 0pt
+\emergencystretch=10pt
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Customize below to suit your needs 
+% The ones that are optional can be left blank. 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% First line of title
+\def\disstitleone{ระบบศูนย์กลางที่จอดรถอัจฉริยะ(Smart Central Parking Hub)}   
+% Second line of title
+%\def\disstitletwo{Project/Indep title line 2 (optional)}   
+% Your first name and lastname
+\def\dissauthor{นายกันต์ดนัย ศรีวัฒนะ\qquad65070507203}   % 1st member
+%%% Put other group member names here ..
+\def\dissauthortwo{นายอัษฎาวุธ โหมดเทศ\qquad65070507228}   % 2nd member (optional)
+\def\dissauthorthree{นายบุรินทร์ ราชกิจจา\qquad65070507235}   % 3rd member (optional)
+\def\dissauthorfour{นายสหสวรรษ ศรีแจ่มใส\qquad65070507237}   % 3rd member (optional)
+
+
+% The degree that you're persuing..
+\def\dissdegree{Bachelor of Engineering} % Name of the degree
+\def\dissdegreeabrev{B.Eng} % Abbreviation of the degree
+\def\dissyear{2025}                   % Year of submission
+\def\thaidissyear{2568}               % Year of submission (B.E.)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Your project and independent study committee..
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\def\dissadvisor{Assoc.Prof. ดร.ประพงษ์ ปรีชาประพาฬวงศ์ , Ph.D.}  % Advisor
+%%% Leave it empty if you have no Co-advisor
+\def\disscoadvisor{}  % Co-advisor
+%\def\disscoadvisortwo{}  % Co-advisor 2 (if any)
+\def\disscoadvisorthree{}  % Co-advisor 3 (You better be building space rocket or curing cancer at this point)
+\def\disscommitteetwo{Asst.Prof. ผศ. ดร. สุธาทิพย์ มณีวงศ์วัฒนา, Ph.D.}  % 3rd committee member (optional)
+\def\disscommitteethree{Asst.Prof. ดร. ณัฐชา เดชดำรง, Ph.D.}   % 4th committee member (optional) 
+\def\disscommitteefour{}    % 5th committee member (optional) 
+
+\def\worktype{Project} %%  Project or Independent study
+\def\disscredit{3}   %% 3 credits or 6 credits
+
+
+\def\fieldofstudy{Computer Engineering} 
+\def\department{Computer Engineering} 
+\def\faculty{Engineering}
+
+\def\thaifieldofstudy{วิศวกรรมคอมพิวเตอร์} 
+\def\thaidepartment{วิศวกรรมคอมพิวเตอร์} 
+\def\thaifaculty{วิศวกรรมศาสตร์}
+ 
+\def\appendixnames{Appendix} %%% Appendices or Appendix
+
+\def\thaiworktype{ปริญญานิพนธ์} %  Project or research project % 
+\def\thaidisstitleone{หัวข้อปริญญานิพนธ์บรรทัดแรก}
+\def\thaidisstitletwo{หัวข้อปริญญานิพนธ์บรรทัดสอง}
+\def\thaidissauthor{นายกันต์ดนัย ศรีวัฒนะ}
+\def\thaidissauthortwo{นายอัษฎาวุธ โหมดเทศ} %Optional
+\def\thaidissauthorthree{นายบุรินทร์ ราชกิจจา} %Optional
+\def\thaidissauthorfour{นายสหสวรรษ ศรีแจ่มใส} %Optional
+
+\def\thaidissadvisor{ดร.ประพงษ์ ปรีชาประพาฬวงศ์}
+%% Leave this empty if you have no co-advisor
+\def\thaidisscoadvisor{} %Optional
+\def\thaidisscoadvisortwo{}% Co-advisor 2 (if any)
+\def\thaidisscoadvisorthree{} % Co-advisor 3 (You better be building space rocket or curing cancer at this point)
+\def\thaidissdegree{วิศวกรรมศาสตรบัณฑิต}
+
+% Change the line spacing here...
+\linespread{1.15}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% End of personal customization.  Do not modify from this part 
+% to \begin{document} unless you know what you are doing...
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%%%%%%%%%%%% Dissertation style %%%%%%%%%%%
+%\linespread{1.6} % Double-spaced  
+%%\oddsidemargin    0.5in
+%%\evensidemargin   0.5in
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\renewcommand{\subfigtopskip}{10pt}
+%\renewcommand{\subfigbottomskip}{-5pt} 
+%\renewcommand{\subfigcapskip}{-6pt} %vertical space between caption
+%                                    %and figure.
+%\renewcommand{\subfigcapmargin}{0pt}
+
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\textfraction}{0.1}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+
+\def\QED{\mbox{\rule[0pt]{1.5ex}{1.5ex}}}
+\def\proof{\noindent\hspace{2em}{\itshape Proof: }}
+\def\endproof{\hspace*{\fill}~\QED\par\endtrivlist\unskip}
+%\newenvironment{proof}{{\sc Proof:}}{~\hfill \blacksquare}
+%% The hyperref package redefines the \appendix. This one 
+%% is from the dissertation.cls
+%\def\appendix#1{\iffirstappendix \appendixcover \firstappendixfalse \fi \chapter{#1}}
+%\renewcommand{\arraystretch}{0.8}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{ragged2e}
+\begin{document}
+
+\pdfstringdefDisableCommands{%
+\let\MakeUppercase\relax
+}
+
+\begin{center}
+  \includegraphics[width=2.8cm]{logo02.jpg}
+\end{center}
+\vspace*{-1cm}
+
+\maketitlepage
+\makesignaturepage 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%% English abstract %%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\abstract
+
+In a multihop ad hoc network, the interference among nodes is
+  reduced to maximize the throughput by using a smallest transmission
+  range that still preserve the network connectivity. However, most
+  existing works on transmission range control focus on the
+  connectivity but lack of results on the throughput performance. This
+  paper analyzes the per-node saturated throughput of an IEEE 802.11b
+  multihop ad hoc network with a uniform transmission range. Compared
+  to simulation, our model can accurately predict the per-node
+  throughput.  The results show that the maximum achievable per-node
+  throughput can be as low as 11\% of the channel capacity in a normal
+  set of $\alpha$ operating parameters independent of node density. However, if
+  the network connectivity is considered, the obtainable throughput
+  will reduce by as many as 43\% of the maximum throughput. 
+
+\begin{flushleft}
+\begin{tabular*}{\textwidth}{@{}lp{0.8\textwidth}}
+\textbf{Keywords}: & Multihop ad hoc networks / Topology control / Single-Hop Throughput
+\end{tabular*}
+\end{flushleft}
+\endabstract
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%% Thai abstract here %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% {\newfontfamily\thaifont{TH Sarabun New:script=thai}[Scale=1.3]
+% \XeTeXlinebreaklocale "th_TH"	
+% \thaifont
+\thaiabstract
+
+ปัจจุบันผู้ใช้งานในพื้นที่ต่าง ๆ เช่น สถานที่ราชการ ห้างสรรพสินค้า และพื้นที่บริการทั่วไป มักพบปัญหาความยุ่งยากในการค้นหาที่จอดรถ เนื่องจากขาดข้อมูลสถานะที่จอดรถที่ชัดเจนและระบบจัดการที่ตอบสนองได้อย่างรวดเร็ว ส่งผลให้เสียเวลาและสร้างความไม่สะดวกในการเข้าใช้พื้นที่ โครงงานนี้นำเสนอระบบศูนย์กลางจัดการที่จอดรถอัจฉริยะ FastPass ซึ่งออกแบบมาเพื่อให้การค้นหา ตรวจสอบสถานะที่จอดรถแบบเรียลไทม์ และการจองพื้นที่เป็นไปอย่างง่ายและทันที ระบบรองรับการขยายตัวและสามารถเชื่อมต่อกับบริการอัตโนมัติต่าง ๆ เช่น ระบบตรวจจับป้ายทะเบียนรถ เพื่อให้กระบวนการเข้า–ออกพื้นที่เป็นไปอย่างราบรื่นและลดขั้นตอนที่ไม่จำเป็น
+[ผลลัพธ์อยู่ในระหว่างรอดำเนินงาน]
+
+\begin{flushleft}
+\begin{tabular*}{\textwidth}{@{}lp{0.8\textwidth}}
+ & \\
+
+\textbf{คำสำคัญ}: &ระบบที่จอดรถอัจฉริยะ / ระบบจองที่จอดรถ / การจัดการที่จอดรถแบบเรียลไทม์ / ระบบอัตโนมัติ / FastPass
+\end{tabular*}
+\end{flushleft}
+\endabstract
+
+%}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% Acknowledgments %%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\preface
+ขอบคุณอาจารย์ที่ปรึกษา กรรมการ พ่อแม่พี่น้อง และเพื่อนๆ คนที่ช่วยให้งานสำเร็จ ตามต้องการ
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%% ToC, List of figures/tables %%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% The three commands below automatically generate the table 
+% of content, list of tables and list of figures
+\tableofcontents                    
+\listoftables
+\listoffigures                      
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%% List of symbols page %%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% You have to add this manually..
+\listofsymbols
+\begin{flushleft}
+\begin{tabular}{@{}p{0.07\textwidth}p{0.7\textwidth}p{0.1\textwidth}}
+\textbf{SYMBOL}  & & \textbf{UNIT} \\[0.2cm]
+$\alpha$ & Test variable\hfill & m$^2$ \\
+$\lambda$ & Interarival rate\hfill &  jobs/second\\
+$\mu$ & Service rate\hfill & jobs/second\\
+\end{tabular}
+\end{flushleft}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%% List of vocabs & terms %%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% You also have to add this manually..
+\listofvocab
+\begin{flushleft}
+\begin{tabular}{@{}p{1in}@{=\extracolsep{0.5in}}p{0.73\textwidth}}
+Test &  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non condimentum purus. Pellentesque sed augue sapien. In volutpat quis diam laoreet suscipit. Curabitur fringilla sem nisi, at condimentum lectus consequat vitae.\\
+MANET & Mobile Ad Hoc Network 
+\end{tabular}
+\end{flushleft}
+
+%\setlength{\parskip}{1.2mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%% Main body %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\chapter{บทนำ}
+
+\emph{หัวข้อต่าง ๆ ในแต่ละบทเป็นเพียงตัวอย่างเท่านั้น หัวข้อที่จะใส่ในแต่ละบทขึ้นอยู่กับโปรเจคของนักศึกษาและอาจารย์ที่ปรึกษา}
+
+\section{ที่มาและความสำคัญ}
+เนื่องจากปัจจุบันในสังคมมีการใช้รถยนต์ในการโดยสารจำนวนมาก ผู้คนอาจต้องเจอกับปัญหาคือการเสียเวลาในการหาที่จอดรถในช่วงเวลาเร่งด่วน ส่งผลทำให้เข้างานหรือเข้าเรียนสาย แถมยังส่งผลต่อโอกาสในการทำงานและหน้าที่การงานเสียหายได้ นอกจากนี้ความไม่แน่นอนว่าจะมีที่จอดรถหรือไม่ ทำก่อให้เกิดความไม่สบายใจตั้งแต่ก่อนออกจากบ้านหรือระหว่างเดินทาง คนที่ใช้รถยนต์มีความกังวลเพราะไม่มั่นใจว่าจะหาที่จอดได้ทันเวลาเมื่อถึงสถานที่ทำงานหรือมหาวิทยาลัย การวนหาที่จอดซ้ำๆ สร้างไม่พอใจเป็นอย่างมากและทำให้เสียพลังงานโดยไม่จำเป็น และในบางครั้งต้องจอดไกลจากอาคารที่ทำงานหรืออาคารเรียน ทำให้ต้องเสียเวลาเดินเพิ่มและไม่สะดวกสบาย นอกจากนี้ยังมีปัญหาที่บุคคลภายนอกเข้ามาใช้พื้นที่จอดร่วมกันโดยไม่มีการแบ่งโซนชัดเจน ส่วนใหญ่มักต้องการที่จอดใกล้อาคารเพื่อความสะดวก แต่เมื่อไม่มีการจัดการที่ดีทำให้เกิดการแย่งพื้นที่ระหว่างบุคคลภายนอกและพนักงานประจำและกีดขวางทางเดินรถ นอกจากนี้ยังมี ผู้มาติดต่อราชการ ผู้รับเหมา หรือผู้มาใช้พื้นที่ บุคคลภายนอกเหล่านี้บางครั้งเข้ามาใช้พื้นที่จอดโดยไม่มีการควบคุมหรือจำกัดสิทธิ์ ส่งผลให้จำนวนที่จอดลดลงไปอีกและสร้างความไม่พอใจให้กับผู้ใช้งานหลักเช่น เจ้าหน้าที่และพนักงานประจำ การที่ผู้ใช้หลายกลุ่มมาใช้พื้นที่ร่วมกันโดยไร้การจัดการที่เป็นระบบ ทำให้เกิดปัญหาขึ้นได้ แถามอาจทำพนักงานประจำรู้สึกโดนเอาเปรียบเพราะโอกาสหาที่จอดน้อยลง ทั้งที่มีความจำเป็นต้องใช้เพื่อเข้าทำงานตรงเวลา เพราะเมื่อหาที่จอดไม่ได้ทำให้กระทบต่อการทำงาน อีกหนึ่งปัญหาที่พบได้บ่อยในที่จอดรถห้างสรรพสินค้าคือ การใช้แสตมป์สัญลักษณ์ เพื่อยืนยันสิทธิ์จอดฟรีหรือขยายเวลาจอดในห้างสรรพสินค้าหรือสถานที่ราชการ ซึ่งจะช่วยลดค่าใช้จ่ายให้ผู้มาใช้บริการ แต่กลับทำให้เกิดความล่าช้าและความไม่สะดวก เช่น ต้องเสียเวลาต่อคิวเพื่อรับการแสตมป์ ต้องเดินไปกลับระหว่างจุดบริการกับลานจอด แถมยังต้องยืนให้บุคคลทางออกตรวจสอบสิทธิ์ให้อีกซึ่งเพิ่มความไม่สะดวกสบาย ส่งผลให้ระบบแบบนี้ไม่ตอบสนองต่อผู้ใช้งานในปัจจุบันที่ต้องการความสะดวก รวดเร็ว และยืดหยุ่น
+\vspace{0.3cm}
+
+จากที่กล่าวมาข้างต้น กลุ่มของพวกเราจึงเกิดแนวคิดพัฒนาระบบที่จอดรถแบบเรียลไทม์และปรับปรุงระบบมอบสิทธิพิเศษแก่ผู้มาใช้งานที่สะดวกมากยิงขึ้น และแก้การใช้แสตมป์เพื่อเพิ่มเวลาจอดรถฟรีแบบเดิมๆ เพื่อช่วยให้วางแผนการเดินทางได้ดีขึ้น ลดความกังวลและความเครียดจากการหาที่จอด เมื่อมีระบบจัดการที่มีประสิทธิภาพ จะสามารถใช้เวลาได้คุ้มค่ามากขึ้นและใช้ชีวิตได้อย่างเต็มที่
+
+%%%%%%%%%%%%%%%%%%%%% ตัวอย่าง %%%%%%%%%%%%%%%%%%%%%
+%ตัวอย่างการใส่อ้างอิงที่มา -> \cite{hypersense} ถ้าต้องการใส่แหล่งอ้างอิงมากกว่า 1 ให้ทำดังนี้ -> \cite{hypersense,bworld} มนุษย์มีความสามารถในการประดิษฐ์คิดค้น มาตั้งแต่สมัยโบราณ ย้อนกลับไปตั้งแต่สมัยยุคปฏิวัติอุตสาหกรรม ที่มนุษย์ได้คิดค้นเครื่องจักรไอน้ำขึ้นมาแล้ว เพื่อเป็นเครื่องทุ่นแรงในการผลิตสิ่งต่างๆ กาลเวลาผ่านพลังไอน้ำก็แปรเปลี่ยนเป็นพลังงานไฟฟ้า จนต่อมาก็ได้มีสิ่งประดิษฐ์ที่พลิกประวัติศาสตร์โลกเกิดขึ้น นั่นก็คือเครื่องคอมพิวเตอร์ การมาของคอมพิวเตอร์นั่นช่วยให้เครื่องจักรสามารถควบคุมแบบอัตโนมัติได้ แม้คอมพิวเตอร์จะมีประโยชน์เป็นอย่างมาก แต่ก็ปฏิเสธไม่ได้ว่าบางอย่างการควบคุมโดย มนุษย์นั้นมีความจำเป็นมากกว่า ซึ่งในปัจจุบันการควบคุมคอมพิวเตอร์ของมนุษย์ ไม่ได้ใช้อวัยวะเพียงแค่มือสองมือ แต่ยังมีการนำอวัยวะอื่นภายในร่างกายมาใช้ควบคุมคอมพิวเตอร์ด้วย ยกตัวอย่างเช่น Amazon Alexa เป็นลำโพงที่เราสามารถออกคำสั่งเสียงเพื่อควบคุมการทำงานต่างๆ ไม่ว่าจะเป็น การตั้งเวลา, สร้างกิจกรรมในปฏิทิน, การแจ้งเตือน, การตรวจเช็คข่าวหรือแม้กระทั่งการสั่งการให้ เปิด-ปิด หลอดไฟภายในห้องได้ อีกทั้งยังมี Kinect Xbox ที่เป็นอุปกรณ์ที่ใช้ตรวจจับการเคลื่อนไหวแล้วนำไปควบคุมตัวละครภายในวีดีโอเกม จนทำให้เกิดความคิดที่จะใช้สมองควบคุมคอมพิวเตอร์โดยตรง โดยหวังผลให้เกิดประสิทธิภาพที่ดีขึ้นกว่าการใช้อวัยวะในการควบคุม จึงเป็นจุดเริ่มต้นของการจินตนาการการเคลื่อนไหว (Motor Imagery) ซึ่งเป็นการจินตนาการว่าเราต้องการจะทำอะไร โดยที่เราไม่ได้ทำสิ่งนั้นจริง เมื่อเราจินตนาการสมองของเราจะส่งสัญญาณคลื่นไฟฟ้าสมองออกมา ซึ่งสามารถตรวจวัดได้ด้วยเครื่องวัดสัญญาณไฟฟ้าสมอง (EEG) 
+%แต่ด้วยความยุ่งยากของอุปกรณ์เครื่องวัดสัญญาณคลื่นไฟฟ้าสมองและมีค่าใช้จ่ายที่ค่อนข้างสูง ทางกลุ่มเราจึงเล็งเห็นว่า อยากที่จะพัฒนาอุปกรณ์เครื่องวัดสัญญาณคลื่นไฟฟ้าสมอง (EEG) โดยมีการลดจำนวนขั้ววัดสัญญาณคลื่นไฟฟ้าสมองให้น้อยลง และมีการพัฒนาการแยกประเภทของสัญญาณให้ดีขึ้น เพื่อการทำงานและควบคุมได้หลากหลายรูปแบบขึ้น ตามอุปกรณ์เครื่องวัดสัญญาณคลื่นไฟฟ้าสมองที่เราใช้ หากผลงานเสร็จสมบูรณ์ จะช่วยให้ผู้คนสามารถเข้าถึงและใช้ง่ายอุปกรณ์เครื่องวัดสัญญาณคลื่นไฟฟ้าสมองได้ง่ายขึ้น จากการที่ความยุ่งยากและค่าใช้จ่ายที่ของอุปกรณ์ลดลง และสามารถนำไปประยุกต์ใช้ในการใช้งานต่างๆได้ เช่น การฟื้นฟูสมรรถภาพทางสมองสำหรับนักกีฬา, การฟื้นฟูสมรรถภาพในผู้ป่วยที่ได้รับผลกระทบจากโรคหลอดเลือดสมอง, การควบคุมอุปกรณ์ช่วยเหลือสำหรับผู้พิการ หรือการเล่นเกมส์ เป็นต้น
+%
+%\url{http://www.cpe.kmutt.ac.th}
+
+
+%วิธีการใส่ลิ้งค์จากเว็บไซต์ ->
+%\href{http://www.cpe.kmutt.ac.th} {http://www.cpe.kmutt.ac.th}
+
+\section{วัตถุประสงค์}
+ระบุสิ่งที่จะทำในโครงการ ซึ่งจะใช้สำหรับการประเมินว่าโครงงานทำสำเร็จหรือไม่
+\vspace{-0.3cm}
+\begin{itemize}
+    \item เพื่อพัฒนาระบบจัดการที่จอดรถ (Parking Management System) ที่ใช้ AI ในการควบคุมการเข้าถึงพื้นที่ (Access Control) สำหรับการใช้งานที่หลากหลาย (Multi-Purpose)
+    \item เพื่อพัฒนาระบบซอฟต์แวร์ที่รองรับการใช้งานในรูปแบบหลายผู้ใช้ ผู้ดูแลระบบสามารถให้สิทธิ์ในการจัดการการเชิญผู้มาเยี่ยมชมแก่ผู้ใช้ได้
+    \item เพื่อพัฒนาเว็บแอปพลิเคชันสำหรับนำมาใช้เป็นตัวกลางในการใช้งานปัญญาประดิษฐ์ เป็นชุมชนและตัวช่วยด้านการพัฒนาตนเองของกลุ่มเป้าหมายได้
+\end{itemize}
+\clearpage
+\section{ขอบเขตของโครงงาน}
+\subsection{การแก้ปัญหา}
+สำหรับผู้ใช้งาน (User) ระบบจะเพิ่มความสะดวกในการใช้งานสำหรับผู้มาติดต่อ โดยระบบนี้สามารถค้นหาที่จอดรถที่ว่างและใกล้มากที่สุดให้กับผู้ใช้งาน และยังสามารถจองล่วงหน้าสำหรับการเข้าใช้งานได้ รวมถึงบันทึกสถานที่ลานจอดไว้สำหรับการใช้งานที่รวดเร็วมากยิ่งขึ้นอีก สำหรับแขกรับเชิญ (Visitor) จะมีความสามารถเพิ่มเติมคือ สามารถรับ QR Code จากผู้ดูแลระบบเพื่อนำมาใช้ในการเข้า-ออกพื้นที่ได้ตามสิทธิ์ที่กำหนด นอกจากนี้ ระบบยังรองรับการควบคุมผ่าน IoT ที่ติดตั้งไว้ตามไม้กั้นทางเข้าออก จะทำงานร่วมกับข้อมูลป้ายทะเบียนรถ เพื่ออนุญาตให้ผู้มาติดต่อสามารถผ่านเข้า-ออกได้อย่างปลอดภัยและเป็นระบบ
+\vspace{0.3cm}
+สำหรับผู้ดูแลระบบ (Admin) จะสามารถสร้างคำเชิญหรือนัดหมายสำหรับผู้มาติดต่อและส่ง QR Code ให้ล่วงหน้าได้ อีกทั้งยังสามารถตรวจสอบประวัติการเข้า-ออกของผู้มาติดต่อที่มาพบได้อย่างละเอียด ระบบยังรองรับการจัดการพื้นที่ โดยผู้ดูแลสามารถกำหนดสิทธิ์การเข้าถึงในแต่ละพื้นที่ได้ ไม่ว่าจะเป็นการควบคุมไม้กั้นในลานจอดรถ หรือการกำหนดช่องจอดรถที่ไม่สามารถใช้งานได้ เพื่อเพิ่มความปลอดภัยและความเป็นระเบยบของพื้นที่โดยรวม
+
+\subsection{ฟีเจอร์}
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Step Go In.jpg}}
+\caption{Step Go In}\label{fig:Step Go In}
+\end{figure}
+\vspace{-1cm}
+\subsubsection{View Parking Map}
+ฟีเจอร์สำหรับการดูแผนผังพื้นที่จอดรถพร้อมตรวจสอบสถานะพื้นที่จอดรถแบบเรียลไทม์
+\subsubsection{Register / Login}
+ฟีเจอร์สำหรับสมัครสมาชิกและเข้าสู้ระบบ User เพื่อให้มีฐานข้อมูลในระบบและใช้งานระบบหลักได้
+\subsubsection{Reserve Parking}
+ฟีเจอร์สำหรับการจองพื้นที่จอดรถ โดยสามารถจองล่วงหน้าได้ 7 วันล่วงหน้า
+\vspace{-0.3cm}
+\begin{itemize}
+    \item เลือกจองวันที่จะเข้ามาจอด
+    \item เลือกช่วงเวลาที่จะเข้ามาจอด (จองขั้นต่ำ 1 ชั่วโมง)
+    \item เลือกโซนพื้นที่จอดรถ โดยระบบจะแสดงที่ว่างให้เห็นชัดเจน ตามวันและเวลาที่เลือก
+\end{itemize}
+\clearpage
+\subsubsection{Check-in Parking}
+ฟีเจอร์สำหรับตรวจสอบข้อมูลผู้ใช้งานที่ต้องการเข้ามาพื้นที่จอดรถ
+\vspace{-0.3cm}
+\begin{itemize}
+    \item สำหรับ Guest ระบบจะค้นหาที่จอดรถที่ว่างและใกล้มากที่สุดให้กับผู้ใช้งาน และสร้าง QR Code Slip ให้สำหรับคนที่เข้ามาจอ walk-in โดยตัวระบบ จะรับค่า เบอร์โทร-ทะเบียนรถ ของตัวผู้ใช้งาน กระบวนการนี้ใช้เวลาไม่เกิน 3 นาทีต่อคัน ผ่าน Kiosk หลังจากนั้นไม้กั้นจะเปิดให้เข้ามาพื้นที่จอดรถอัตโนมัติ
+    \item สำหรับ Visitor/Staff/User(Login) ระบบจะค้นหาที่จอดรถที่ว่างและใกล้มากที่สุดให้กับผู้ใช้งาน หรือกรณีจองล่วงหน้าสำหรับการเข้าใช้งาน ระบบตรวจสอบฐานข้อมูลผู้ใช้อัตโนมัติหลังจากนั้น ไม้กั้นจะเปิดให้เข้ามาพื้นที่จอดรถอัตโนมัติ
+\end{itemize}
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Stamp System.jpg}}
+\caption{Stamp System}\label{fig:Stamp System}
+\end{figure}
+\vspace{-1cm}
+\subsubsection{Received Stamp}
+ฟีเจอร์สำหรับเข้าร่วมในงาน หรือกิจกรรมต่างๆ และเข้าร่วมในงานเสร็จสิ้น หรือทำเงื่อนไขครบถูกต้อง ผู้เข้าร่วมได้รับ Stamp(โดย Stamp จะเป็น Code สุ่มสร้างใหม่ตลอดและสามารถกรอกใช้งาน ภายใน 15 นาที เท่านั้นเมื่อใช้แล้ว Code จะไม่สามารถนำกลับมาใช้ใหม่ได้)
+
+\subsubsection{Update Stamp}
+ฟีเจอร์สำหรับ Update ข้อมูลระบบด้วยการใส่ Code Stamp เพื่อให้ได้ส่วนลดค่าที่จอดได้
+
+\clearpage
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Step Go Out.jpg}}
+\caption{Step Go Out}\label{fig:Step Go Out}
+\end{figure}
+\vspace{-1cm}
+\subsubsection{Pay Parking Bill}
+ฟีเจอร์สำหรับจ่ายเงินค่าที่จอดรถ (เฉพาะ User(Login) เท่านั้น) โดยมีเวลา 15 นาทีในการเดินทางไปยังจุด Check-out Parking เพื่อป้องกันคนจ่ายเงินและไม่ออกตามเวลาที่กำหนด
+
+\subsubsection{Check-out Parking}
+ฟีเจอร์สำหรับตรวจสอบข้อมูลผู้ใช้งานที่ต้องการออกจากพื้นที่จอดรถ
+\vspace{-0.3cm}
+\begin{itemize}
+    \item สำหรับ Guest ระบบจะทำการเก็บเงินค่าที่จอดรถตามระยะเวลาที่ได้จอดจริง โดยวิธีการชำระเงินผ่านทาง QR Code Slip ที่ได้ตอนเดินทางเข้ามายังพื้นที่จอดรถ(ถ้ามี Time Stamp จะได้ส่วนลดเพิ่มเติม) ผ่าน Kiosk หลังจากนั้นไม้กั้นจะเปิดให้ออกจากพื้นที่จอดรถอัตโนมัติ
+    \item สำหรับ Visitor/Staff/User(Login) โดยวิธีการชำระเงินผ่านทางเว็ปแอปพลิเคชัน ระบบตรวจสอบฐานข้อมูลผู้ใช้อัตโนมัติ (ถ้ามี Stamp จะได้ส่วนลดเพิ่มเติม) หลังจากนั้นไม้กั้นจะเปิดให้ออกจากพื้นที่จอดรถอัตโนมัติ
+\end{itemize}
+
+\subsection{ผู้ใช้งาน}
+กลุ่มผู้ใช้งานของระบบประกอบด้วย 8 กลุ่มหลัก ได้แก่ ผู้ใช้รถทั่วไปที่ต้องการจอดรถ, ผู้ใช้ที่ใช้ที่จอดรถในองค์กรนั่นๆ, ผู้ใช้งานที่ลงทะเบียนเข้าสู้ระบบ, แขกผู้ได้รับเชิญ, ผู้ที่มีส่วนร่วมกับการจัดการที่จอดรถ, ผู้จัดงานที่ต้องการควบคุมเกี่ยวกับสิทธิ์จอดรถของผู้เข้าร่วมงาน, ผู้ดูแลระบบ, ผู้ดูแลระบบขั้นสูง โดยแต่ละกลุ่มมีสิทธิ์การใช้งานและบทบาท แตกต่างกัน ดังนี้
+\subsubsection{ผู้ใช้งานภายนอกที่ต้องการจอดรถ ( Guest )}
+ผู้ใช้ประเภทนี้คือบุคคลทั่วไปที่ต้องการเข้ามาใช้บริการที่จอดรถ โดยไม่ใช่บุคลากรภายในองค์กรหรือผู้ที่ได้รับเชิญล่วงหน้า ไม่สามารถจองล่วงหน้าได้ หากต้องการเข้าจอดจะต้องใช้บริการตู้ kiosk เพื่อรับสลิปถึงจะเข้าใช้บริการได้ ในกลุ่มผู้ใช้งานนี้อาจจะมีค่าใช้จ่ายหากใช้บริการถึงกำหนด
+
+\subsubsection{ผู้ใช้งานที่ลงทะเบียนเข้าสู่ระบบ ( User )}
+ผู้ใช้ประเภทนี้คือบุคคลทั่วไปที่ต้องการเข้ามาใช้บริการที่จอดรถ โดยมีการลงทะเบียนเข้าสู่เว็ปแอปพลิเคชันและมีฐานข้อมูลอยู่ในระบบ สามารถตรวจสอบสถานะการจอดรถและแผนที่แบบเรียลไทม์ได้ และสามารถจองที่จอดรถล่วงหน้าได้ผ่านแอปพลิเคชัน ไม่จำเป็นต้องทำรายการที่ตู้กดอัตโนมัติเมื่อเข้าสู่พื้นที่ เนื่องจากข้อมูลถูกบันทึกไว้ในระบบแล้ว เมื่อรถเข้ามาถึง ไม้กั้นจะเปิดโดยอัตโนมัติ และระบบจะอัพเดตสถานะที่จอดรถทันที
+
+\subsubsection{ผู้ใช้ที่ใช้ที่จอดรถในองค์กรนั่นๆ ( Staff )}
+ผู้ใช้ประเภทนี้หมายถึงบุคลากรภายในองค์กรที่มีสิทธิ์การใช้งานระบบจอดรถโดยตรง ซึ่งจะมีการจำกัดพื้นที่เฉพาะไว้ให้สำหรับกลุ่มนี้แล้ว ตามระยะเวลาการทำงานที่กำหนดกับองค์กรเอาไว้ และกลุ่มผู้ใช้นี้สามารถตรวจสอบสถานะการจอดรถและแผนที่แบบเรียลไทม์ได้ สามารถจองที่จอดรถล่วงหน้าได้ผ่านแอปพลิเคชัน ไม่จำเป็นต้องทำรายการที่ตู้กดอัตโนมัติเมื่อเข้าสู่พื้นที่ เนื่องจากข้อมูลถูกบันทึกไว้ในระบบแล้ว เมื่อรถเข้ามาถึง ไม้กั้นจะเปิดโดยอัตโนมัติ และระบบจะอัพเดตสถานะที่จอดรถทันที
+
+\subsubsection{แขกผู้ได้รับเชิญ ( Visitor )}
+กลุ่มนี้หมายถึงผู้ที่ได้รับอนุญาตให้ใช้ที่จอดรถชั่วคราวตามคำเชิญขององค์กร ลักษณะการใช้งานใกล้เคียงกับ staff โดยระบบจะบันทึกข้อมูลไว้ล่วงหน้า ทำให้ไม่ต้องทำรายการที่ตู้กดอัตโนมัติ ไม้กั้นจะเปิดโดยอัตโนมัติ และระบบปรับสถานะการจอดรถเช่นเดียวกับ staff
+
+\subsubsection{ผู้ที่มีส่วนร่วมกับการจัดการที่จอดรถ ( Check-Admin )}
+ผู้ใช้กลุ่มนี้มีสิทธิ์ในการควบคุมและจัดการบางส่วนของระบบ โดยหน้าที่หลัก ได้แก่ ดูปัญหาที่เกิดขึ้นทั้งหมดในลานจอด, การเปิด–ปิดช่องจอดรถ, การควบคุมไม้กั้นทางเข้า–ออก (เปิดหรือปิดตามความจำเป็น)
+
+\subsubsection{ผู้จัดงานที่ต้องการควบคุมเกี่ยวกับสิทธิ์จอดรถของผู้เข้าร่วมงาน (invite-admin)}
+ผู้ใช้ประเภทนี้ได้รับสิทธิ์ในการจัดการเกี่ยวกับสิทธิ์การใช้งานที่จอดรถของบุคคลอื่น โดยเฉพาะในกรณีที่มีการจัดกิจกรรมหรือการประชุม โดยสามารถ มอบสิทธิ์ให้ Guest กลายเป็น Visitor เพื่อให้สามารถใช้งานระบบได้สะดวกขึ้น สิทธิ์ Invite-Admin จะมีวันหมดอายุ เมื่อครบกำหนด บทบาทจะถูกปรับกลับเป็น Staff โดยอัตโนมัติ
+
+\subsubsection{ผู้ดูแลระบบ (Admin)}
+Admin คือผู้ที่มีสิทธิ์ในการจัดการระบบ สามารถกำหนดค่าและควบคุมการทำงานได้ทุกอย่าง ได้แก่ ปรับเปลี่ยนเงื่อนไขการจอดฟรี, ปรับอัตราค่าบริการจอดรถต่อชั่วโมงได้ตามนโยบาย, เปิด–ปิดช่องจอดรถได้ตามความเหมาะสม, ควบคุมไม้กั้นอัตโนมัติทั้งทางเข้าและทางออก, จัดการสิทธิ์ผู้ใช้งาน ได้แก่ Check-Admin และ Invite-Admin พร้อมกำหนดระยะเวลาหมดอายุสิทธิ์การใช้งาน
+
+\subsubsection{ผู้ดูแลระบบขั้นสูง (Super Admin)}
+Super Admin คือผู้ที่มีสิทธิ์สูงสุดในการจัดการระบบ สามารถทำเงื่อนไขของ Admin, Check-Admin และ Invite-Admin ได้ทั้งหมด อีกทั้งยังสามารถกำหนดสิทธิ์การใช้งานของ User แต่ละประเภทได้
+
+\subsection{Operating Systems}
+เว็บไซต์สามารถใช้งานผ่าน Web Application บนระบบปฏิบัติการหลัก ได้แก่
+\vspace{-0.5cm}
+\subsubsection{\textnormal{Windows}}
+\subsubsection{\textnormal{MacOS}}
+\subsubsection{\textnormal{Android}}
+\subsubsection{\textnormal{IOS}}
+
+\clearpage
+\section{การแยกย่อยงาน และแผนการดำเนินงาน}
+ \textbf{รายงาน}
+\vspace{-0.5cm}
+\subsection{\textnormal{เลือกและศึกษาหัวข้อ Senior Project}}
+\subsection{\textnormal{จัดทำ Idea Document}}
+\subsection{\textnormal{จัดทำ Detailed Proposal}}
+\subsection{\textnormal{จัดทำ Detailed Proposal Final}}
+\subsection{\textnormal{เตรียมการนำเสนอโครงงานภาคการศึกษาที่ 1}}
+\subsection{\textnormal{นำเสนอโครงงานภาคการศึกษาที่ 1}}
+\subsection{\textnormal{จัดทำรายงานฉบับสมบูรณ์}}
+\subsection{\textnormal{เตรียมการนำเสนอโครงงานภาคการศึกษาที่ 2}}
+\subsection{\textnormal{นำเสนอโครงงานภาคการศึกษาที่ 2}}
+
+\vspace{0.5cm}
+\textbf{ศึกษาเทคโนโลยีและเครื่องมือที่จำเป็น}
+\vspace{-0.5cm}
+\subsection{\textnormal{ศึกษาเทคโนโลยีและเครื่องมือที่จำเป็น}}
+\subsubsection{\textnormal{ศึกษา Ionic และ Angular สำหรับ Frontend}}
+\subsubsection{\textnormal{ศึกษา Nest.js และ Supabase สำหรับ Backend}}
+\subsubsection{\textnormal{ศึกษา Docker สำหรับการ Deploy}}
+
+\subsection{\textnormal{วิเคราะห์และออกแบบระบบ}}
+\subsubsection{\textnormal{จัดทำ Use case Diagram และ Sequence Diagram}}
+\subsubsection{\textnormal{ออกแบบ Functional Requirement}}
+\subsubsection{\textnormal{ออกแบบ ER Diagram และโครงสร้างฐานข้อมูล}}
+
+\vspace{0.5cm}
+\textbf{การพัฒนาโมดูลการทำงานหลัก}
+\vspace{-0.5cm}
+\subsection{\textnormal{พัฒนา Backend}}
+\subsubsection{\textnormal{พัฒนา Backend}}
+\subsubsection{\textnormal{สร้าง GraphQL API}}
+\subsubsection{\textnormal{เชื่อมต่อ Supabase (Database และ Authentication)}}
+\subsubsection{\textnormal{สร้างระบบจัดการข้อมูล (ผู้ใช้, ช่องจอด, ประวัติการเข้า-ออก)}}
+
+\subsection{\textnormal{พัฒนา Frontend}}
+\subsubsection{\textnormal{ออกแบบ User Interface ด้วย Figma}}
+\subsubsection{\textnormal{พัฒนา Mobile Application ด้วย Ionic + Angular}}
+\subsubsection{\textnormal{เชื่อมต่อกับ Backend ผ่าน API)}}
+
+\clearpage
+\textbf{การรวมระบบและทดสอบ}
+\vspace{-0.5cm}
+\subsection{\textnormal{สร้าง Prototype ของระบบ}}
+\subsubsection{\textnormal{รวม Frontend + Backend + LPR Module}}
+\subsubsection{\textnormal{ทดสอบการทำงานเบื้องต้น}}
+
+\subsection{\textnormal{การทดสอบระบบ}}
+\subsubsection{\textnormal{สร้าง Test Cases}}
+\subsubsection{\textnormal{ทำ Unit Testing}}
+\subsubsection{\textnormal{Integration Testing}}
+\subsubsection{\textnormal{Usability Testing (ทดสอบกับผู้ใช้งานจริง)}}
+
+\vspace{0.5cm}
+\textbf{การ Deploy และการส่งมอบ}
+\vspace{-0.5cm}
+\subsection{\textnormal{Deploy ระบบ}}
+\subsubsection{\textnormal{ติดตั้งระบบด้วย Docker และ Supabase}}
+\subsubsection{\textnormal{ทดสอบระบบ Staging และ Production}}
+
+\subsection{\textnormal{จัดทำเอกสารประกอบโครงงาน}}
+\subsubsection{\textnormal{เอกสารคู่มือผู้ใช้}}
+\subsubsection{\textnormal{เอกสาร API Documentation}}
+\subsubsection{\textnormal{Integration Testing}}
+\subsubsection{\textnormal{Deployment Guide}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ตารางการดำเนินงาน %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section{ตารางการดำเนินงาน}
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Gantt chart 1.png}}
+\caption{ตารางการดำเนินโครงงาน ภาคการศึกษาที่ 1/2568}\label{fig:Gantt chart 1}
+\end{figure}
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Gantt chart 2.png}}
+\caption{ตารางการดำเนินโครงงาน ภาคการศึกษาที่ 1/2568 ( ต่อ )}\label{fig:Gantt chart 2}
+\end{figure}
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.9\textwidth]{./Section 1/Gantt chart 3.png}}
+\caption{ตารางการดำเนินโครงงาน ภาคการศึกษาที่ 2/2568}\label{fig:Gantt chart 3}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ตารางการดำเนินงาน %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{ แผนการดำเนินงาน}
+
+\subsection{ผลการดำเนินงานในภาคการศึกษาที่ 1}
+
+\subsubsection{\textnormal{จัดทำรายงานความก้าวหน้าฉบับกลางภาค (บทที่ 1-3) ได้แก่}}
+\begin{itemize} 
+    \item บทที่ 1 ความเป็นมาและวัตถุประสงค์
+    \item บทที่ 2 ทบทวนวรรณกรรมที่เกี่ยวข้อง
+    \item บทที่ 3 วิธีการดำเนินงานและเครื่องมือที่ใช้
+\end{itemize}
+
+\subsubsection{\textnormal{ออกแบบโครงสร้างของแอปพลิเคชัน}}
+\begin{itemize} 
+    \item แผนผังภาพรวมระบบ (System Overview)
+    \item แผนผังการทำงาน (Flowchart, Sequence Diagram)
+    \item Use Case Diagram และ User Journey
+    \item ออกแบบหน้าตาเบื้องต้น (UI Wireframe \& Mockup บน Figma)
+\end{itemize}
+
+\subsubsection{\textnormal{ออกแบบโครงสร้างฐานข้อมูล (Database Schema) และ ER-Diagram}}
+
+\subsection{ผลการดำเนินงานในภาคการศึกษาที่ 2}
+
+\subsubsection{\textnormal{จัดทำรายงานฉบับสมบูรณ์ (รวมบทที่ 1-5)}}
+\begin{itemize} 
+    \item เพิ่มผลการทดลองและสรุปผลการดำเนินงาน
+\end{itemize}
+
+\subsubsection{\textnormal{พัฒนาโมเดล Machine Learning สำหรับ Image Classification และ Volume Estimation สำเร็จ}}
+
+\subsubsection{\textnormal{พัฒนาโมเดล Chatbot เพื่อช่วยตอบคำถามผู้ใช้งาน/เจ้าหน้าที่}}
+
+\subsubsection{\textnormal{พัฒนาแอปพลิเคชัน (Front-end: Ionic + Angular / Back-end: Express js + Supabase)}}
+\begin{itemize} 
+    \item เชื่อมต่อกับระบบสแกนป้ายทะเบียน
+    \item เชื่อมต่อกับฐานข้อมูลและ ML Model
+    \item เชื่อมต่อกับ Chatbot
+\end{itemize}
+
+\subsubsection{\textnormal{ทดสอบการใช้งาน (Testing \& QA)}}
+\begin{itemize} 
+    \item Unit Test, Integration Test
+    \item User Acceptance Test (UAT)
+    \item แก้ไขปรับปรุงตามผลการทดสอบ
+\end{itemize}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ทฤษฎีความรู้และงานที่เกี่ยวข้อง %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{ทฤษฎีความรู้และงานที่เกี่ยวข้อง}
+
+\emph{หัวข้อต่าง ๆ ในแต่ละบทเป็นเพียงตัวอย่างเท่านั้น หัวข้อที่จะใส่ในแต่ละบทขึ้นอยู่กับโปรเจคของนักศึกษาและอาจารย์ที่ปรึกษา}
+\section{ทฤษฎีที่เกี่ยวข้อง}
+
+\subsection{Hexagonal Architecture}
+จากการสัมภาษณ์แบบตัวต่อตัวและแบบสอบถามเห็นได้ว่าระบบที่มีอยู่อาจจะยังไม่สามารถตอบโจทย์การใช้งานที่ครอบคลุมกลุ่มผู้ใช้หลากหลายประเภท ไม่ว่าจะเป็น user ที่ต้องการจองล่วงหน้า guest ที่เข้ามาใช้งานทันที หรือ visitor ที่ได้รับเชิญพิเศษ อีกทั้งยังขาดการนำฟีเจอร์ใหม่ๆ เช่น การเข้าสู่ระบบด้วย passkey และระบบ e-Stamp สำหรับส่วนลด ดังนั้น ระบบที่พวกเรานำเสนอในงานนี้จะเน้นการพัฒนา แพลตฟอร์มจัดการลานจอดรถแบบครอบคลุม ที่สามารถรองรับผู้ใช้ทุกประเภท เชื่อมต่อกับตู้ Check-in/Check-out รองรับการชำระเงินออนไลน์ และเพิ่มความสะดวกสบายด้วย Service ด้านความปลอดภัย
+
+\subsection{Event Sourcing}
+เป็นรูปแบบการจัดเก็บข้อมูลที่บันทึกการเปลี่ยนแปลงของระบบในรูปของ events แทนการเก็บแบบ current state โดยแต่ละ event คือสิ่งที่เกิดขึ้นในระบบและจะถูกบันทึกเป็น event  และเก็บลงใน event store ซึ่งจะสามารถ replay เพื่อสร้าง current state ได้ตลอดและสามารถ ย้อนกลับมาตรวจสอบ event ที่เกิดขึ้น และรองรับให้สามารถเช็คย้อนหลังได้ และช่วยในการวิเคราะห์พฤติกรรมของผู้ใช้ได้ นอกจางนี้ยังสามารถนาปรับใช้กับการออกแบบระบบแบบ distributed systems และ microservices ที่ต้องการความสอดคล้องกันแบบ eventual consistency และ event-driven communication
+
+\subsection{CQRS (Command Query Responsibility Segregation)}
+CQRS เป็นรูปแบบการออกแบบ Microsevice ที่แยกหน้าที่ของการเขียนข้อมูล ออกจากการอ่านข้อมูล โดยแต่ละส่วนจะมีรูปแบบของตนเองที่ออกแบบมาโดยเฉพาะ ฝั่งเขียน จะรับผิดชอบการเปลี่ยนแปลงข้อมูลของระบบ เช่น สร้าง แก้ไข หรือลบข้อมูล โดยไม่คืนค่าผลลัพธ์ของข้อมูลที่ใช้ ส่วนฝั่งอ่านจะรับผิดชอบการดึงข้อมูลมาแสดงผล โดยไม่กระทบต่อสถานะของระบบ การแยกนี้ช่วยให้แต่ละฝั่งสามารถปรับแต่งให้เหมาะสมกับงานเฉพาะ เช่น ปรับประสิทธิภาพ scalability อีกทั้งในระบบที่มีความซับซ้อนสูง หรือมีความต้องการด้านอ่านข้อมูลบ่อยแต่เขียนข้อมูลน้อย การใช้ CQRS จะช่วยลดคอขวด และทำให้โค้ดมีความเป็นระเบียบ และดูแลรักษาได้ง่ายขึ้น
+
+\subsection{Service Mesh}
+คือโครงสร้างพื้นฐานที่ช่วยจัดการการสื่อสารระหว่าง microservices โดยแยกการทำงานด้านเครือข่ายและการทำงานร่วมกันของบริการออกจาก business logic ของแต่ละ service เพื่อให้แต่ละ microservices ไม่ต้องรับผิดชอบงานเช่น discovery, load balancing, routing, retry, circuit breaking, security, policy enforcement, และ observability  โดยตรง ซึ่งการมี Service Mesh ช่วยให้ระบบสามารถปรับปรุง resilience ลดความผิดพลาด เพิ่มความปลอดภัย, และมองเห็นภาพรวมของระบบได้ดีขึ้น
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ผลิตภัณฑ์ที่มีอยู่ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section{ผลิตภัณฑ์ที่มีอยู่}
+ผลิตภัณฑ์ที่มีอยู่แล้วในปัจจุบันมีหลายระบบที่ถูกนำมาใช้เพื่อจัดการพื้นที่ลานจอดรถ โดยระบบที่เป็นที่รู้จักที่สุดคือแอปพลิเคชัน เช่น EasyPark และ ParkMobile ซึ่งเปิดให้ผู้ใช้สามารถค้นหาพื้นที่ลานจอดรถ จองล่วงหน้า และชำระเงินผ่านสมาร์ทโฟน โดยจุดเด่นของระบบเหล่านี้คือความสะดวกในการค้นหาและจ่ายเงิน แต่ข้อจำกัดที่พบเห็นคือระบบออกแบบมาเพื่อผู้ใช้ที่ทำการจองเท่านั้น ไม่ได้รองรับผู้ที่เข้ามาใช้แบบ guest หรือ visitor อีกตัวอย่างหนึ่งคือ Parkopedia ซึ่งให้บริการข้อมูลพื้นที่ลานจอดรถในหลายเมืองทั่วโลก ระบบนี้สามารถบอกตำแหน่งที่ลานจอดว่าง อัตราค่าบริการ และรีวิวจากผู้ใช้ แต่ Parkopedia ไม่ได้ให้บริการในด้าน การจัดการ โดยตรง เช่น การเช็กอิน/เช็กเอาต์ หรือการออกตั๋วอิเล็กทรอนิกส์สำหรับชำระเงิน
+\vspace{0.3cm}
+
+และในประเทศไทย ระบบลานจอดรถของ ห้างสรรพสินค้าและศูนย์การค้า ส่วนใหญ่ยังคงใช้บัตรกระดาษหรือบัตรแม่เหล็ก ผู้ใช้สามารถนำบัตรไปแสตมป์ที่ร้านค้าเพื่อรับสิทธิ์ลดค่าจอด วิธีนี้ได้รับความนิยมและเป็นที่คุ้นเคยของผู้ใช้ แต่ยังเป็นระบบแบบออฟไลน์ ที่ต้องใช้แรงงานคนและยังเสี่ยงต่อการทำบัตรหาย อีกทั้งยังไม่สามารถเชื่อมต่อกับระบบออนไลน์ได้โดยตรง ขณะเดียวกัน มีบางพื้นที่ที่เริ่มใช้ เทคโนโลยี Smart Parking เช่น กล้อง License Plate Recognition (LPR) ที่ตรวจจับทะเบียนรถเพื่อเปิดไม้กั้นอัตโนมัติ หรือการใช้ QR Code สำหรับชำระเงินค่าจอดผ่าน e-wallet แม้จะทันสมัย แต่ระบบเหล่านี้มีข้อจำกัดในแง่ต้นทุนสูง และยังไม่รองรับการใช้งานในเชิงยืดหยุ่น เช่น การมอบสิทธิ์การจองให้ visitor หรือการใช้ส่วนลดด้วย code stamp ดิจิทัล
+\vspace{0.3cm}
+
+จากการสำรวจสิ่งที่มีอยู่จริงพวกเราจึงเห็นได้ว่าแม้ระบบต่าง ๆ จะช่วยให้ผู้ใช้สะดวกขึ้น แต่ยังไม่สามารถรวมความสามารถที่หลากหลายไว้ในแพลตฟอร์มเดียวกันได้ โดยเฉพาะการจัดการผู้ใช้หลายประเภทที่เราเขากำลังจะทำ การออกตั๋วอิเล็กทรอนิกส์ที่เชื่อมกับระบบชำระเงิน และการใช้ e-stamp แบบออนไลน์เพื่อรับสิทธิ์ลดค่าจอด รวมถึงระบบที่พัฒนาขึ้นในงานนี้จึงเป็นการเติมส่วนที่ขาดไป โดยนำจุดเด่นของแต่ละผลิตภัณฑ์มารวมกันและเพิ่มความแตกต่างให้กันผลิตภัณฑของพวกเรา
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%55
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{วิธีการดำเนินงาน}
+
+\emph{หัวข้อต่าง ๆ ในแต่ละบทเป็นเพียงตัวอย่างเท่านั้น หัวข้อที่จะใส่ในแต่ละบทขึ้นอยู่กับโปรเจคของนักศึกษาและอาจารย์ที่ปรึกษา}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  การสำรวจความต้องการกับผู้ใช้ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{การสำรวจความต้องการกับผู้ใช้}
+\subsection{การสัมภาษณ์เชิงคุณภาพแบบตัวต่อตัว}
+[เติมข้อมูล]โพสต์คอมเมนต์ ซีดาน กิฟท์ เคสกลาสฟยอร์ดหลวงพี่อยุติธรรม เบิร์นเยอร์บีรา บูมวิลเลจ ฟลุครูบิกอุปสงค์สะบึมส์ภควัทคีตา วีไอพี ชัวร์ละติน ชีสเทอร์โบฟยอร์ดต่อยอด คาเฟ่อัลมอนด์แฟนตาซีเยอร์บีราฮองเฮา แมคเคอเรลมาเฟียน็อกว่ะบริกร โพลล์แบล็กสเตย์พาสตา สไลด์ดีพาร์ตเมนท์ติ๋มแพทยสภา ปัจเจกชนสุริยยาตร ปาร์ตี้ไนน์แฟกซ์ปาสเตอร์ตู้เซฟ
+ฟรุตสป็อตตะหงิดสเก็ตช์ ไวอะกร้าแรงใจเต๊ะ สเตชั่นเสกสรรค์ แบรนด์ล็อตเสือโคร่งแชมเปี้ยนวาไรตี้ อุปนายิกาแตงโมสติ๊กเกอร์สเก็ตช์นินจา คันธาระรามเทพไฮเอนด์ไทม์ แคมป์สุริยยาตร์ตรวจทานลิมิตจังโก้ เย้ว ต่อรองซีเนียร์บิ๊กอิ่มแปร้แบรนด์ สต๊อคชาร์ต โปสเตอร์ มาม่าแพกเกจทัวร์ เปียโนปูอัดแมชีนโกะแฟรี่ สตรอเบอรีแซมบ้าดิกชันนารีวาไรตี้ โชห่วยเพียบแปร้ ทอล์คแอ๊บแบ๊วมินท์ไวอะกร้า
+แดนซ์แดนซ์วอฟเฟิลสต๊อค หน่อมแน้มใช้งานสตรอเบอรีอพาร์ทเมนท์ฮิบรู แกรนด์ฟรังก์ผู้นำ บริกร เนิร์สเซอรีบ็อกซ์ยอมรับโจ๋ โหงวเฮ้ง ถูกต้องคอรัปชันรันเวย์ แชมเปี้ยนแมชีนรีเสิร์ช ศิรินทร์ซ้อตุ๊ดยอมรับ แอ็กชั่นมอคคาเทวาอิ่มแปร้คอนแท็ค แชมเปญ ซูเปอร์ ซีดาน ไลน์เที่ยงคืนสติ๊กเกอร์บัตเตอร์ครัวซองต์ สามช่าภควัมบดีเอ็กซ์โป ช็อปปิ้งครูเสดโอเวอร์
+แชมเปี้ยนวาริชศาสตร์มัฟฟิน ฮอตดอกกิมจิเคลมวอลซ์พุทธศตวรรษ เลดี้แตงกวาออดิทอเรียมแคมป์สเตย์ เคลมแจ็กพอตอุตสาหการครูเสด ขั้นตอน เที่ยงคืนบ็อกซ์บูมแจ็กเก็ตมยุราภิรมย์ ศิรินทร์ อะสลัมแอลมอนด์แฟนซีเซรามิก เซรามิกการันตี ชาร์ตโมเต็ลจูน เมเปิลเซรามิกเพาเวอร์โลชั่นคำตอบ บัลลาสต์ แคนยอน เลสเบี้ยน บลอนด์แอดมิสชันสโตร์เดี้ยง โปรเจ็กต์จูเนียร์สเตริโอบิ๊กตะหงิด
+ซีเรียสโปรเจ็ค ถูกต้องมาร์ตเมคอัพ โครนาแพทยสภาโปรโมเตอร์จ๊าบโปรโมเตอร์ ออร์แกนสไตรค์เชอร์รี่ไฮเทคมั้ง โลโก้ยิวเช็งเม้งอัลมอนด์ โปรเจ็คสหัชญาณเอ็กซ์โปบาร์บี้ คัตเอาต์สจ๊วตครัวซองแซมบ้าบึ้ม ปัจเจกชนไฮเทคอริยสงฆ์ออร์แกนแฮมเบอร์เกอร์ กลาสอิออนซูเอี๋ยรามาธิบดีการันตี ซีนีเพล็กซ์ไฮเอนด์ดยุกละอ่อนเทรลเลอร์ ไลน์ แจ็กพ็อตวันเวย์ปาสเตอร์ แคมเปญอพาร์ตเมนท์กุมภาพันธ์วีไอพี ตะหงิด จูเนียร์ซัพพลายเออร์ แบรนด์รามาธิบดีเที่ยงวันพาร์
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ข้อกำหนดของระบบ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\subsection{ข้อกำหนดของระบบ}
+\subsubsection{Functional Requirements (FR)}
+\begin{table}[h!]
+    \centering
+    \renewcommand{\arraystretch}{1.5} % เพิ่มความสูงบรรทัดให้ดูสบายตาเหมือนในรูป
+    \begin{tabularx}{\textwidth}{|l|X|} % X คือคอลัมน์ที่ยืดหดและตัดคำอัตโนมัติ
+        \hline
+        FR-01 Real-time Availability & ผู้ใช้ต้องสามารถดูสถานะที่จอดรถ (ว่าง/เต็ม) ได้แบบเรียลไทม์ผ่านแอปพลิเคชัน \\
+        \hline
+        FR-02 Zone-based Parking & ระบบต้องสามารถจำกัดการเข้าจอดในโซนต่างๆ ตามบทบาทของผู้ใช้ \\
+        \hline
+        FR-03 Digital Validation (E-Stamp) & ผู้ใช้สามารถใช้ QR Code ในแอปพลิเคชันเพื่อรับสิทธิ์จอดรถพิเศษได้ \\
+        \hline
+        FR-04 Automated Fee Calculation & ผู้ใช้สามารถใช้ QR Code ในแอปพลิเคชันเพื่อรับสิทธิ์จอดรถพิเศษได้ \\ 
+        % หมายเหตุ: ข้อความในรูปต้นฉบับ FR-04 ซ้ำกับ FR-03 ครับ ผมพิมพ์ตามรูปให้ก่อน
+        \hline
+        FR-05 Search and Filtering & ผู้ใช้สามารถค้นหาและกรองลานจอดรถตามโซนหรือชั้นได้ \\
+        \hline
+        FR-06 Admin Dashboard & ผู้ดูแลระบบ (Admin) สามารถจัดการข้อมูลผู้ใช้ กำหนดโซน และดูรายงานสถิติการใช้งานได้ \\
+        \hline
+        FR-07 Pre-booking & ผู้ใช้สามารถจองที่จอดรถล่วงหน้าได้ตามสิทธิ์ของตน \\
+        \hline
+    \end{tabularx}
+\end{table}
+% ---  Non-Functional Requirements ---
+\subsubsection{Non-Functional Requirements (NFR)}
+
+\begin{table}[h!]
+    \centering
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabularx}{\textwidth}{|l|X|}
+        \hline
+        NFR-01 Usability & ต้องมี UI ที่ใช้งานง่าย แสดงผลแผนที่ชัดเจน และไม่ซับซ้อน \\
+        \hline
+        NFR-02 Performance & การอัพเดตสถานะลานจอดรถบนแผนที่ต้องแสดงผลภายใน 2 วินาที \\
+        \hline
+        NFR-03 Security & ระบบต้องมีการเข้ารหัสข้อมูลส่วนตัวและข้อมูลการชำระเงิน พร้อมระบบยืนยันตัวตนที่ปลอดภัย \\
+        \hline
+        NFR-04 Compatibility & ต้องทำงานได้บนระบบปฏิบัติการ iOS และ Android \\
+        \hline
+        NFR-05 Reliability & ระบบต้องมีความเสถียรและพร้อมใช้งานมากกว่า 90\% uptime โดยเฉพาะระบบเซ็นเซอร์และประตูทางเข้า-ออก \\
+        \hline
+    \end{tabularx}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%  ความสามารถของระบบ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section{ความสามารถของระบบ}
+\subsection{Use Case Diagram}
+\begin{figure}[!h]\centering
+ \setlength{\fboxrule}{0.2mm} 
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.6\textwidth]{./Diagram/FastPass Diagram-Ues Case _การจอง.pdf}}
+\caption{Ues Case Diagram (ระบบจอดรถ)}\label{fig:FastPass Diagram-Ues Case _การจอง}
+\end{figure}
+
+\begin{figure}[!h]\centering
+ \setlength{\fboxrule}{0.2mm} 
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.6\textwidth]{./Diagram/FastPass Diagram-Use Case _ระบบจัดการส่วนกลาง.pdf}} 
+\caption{Ues Case Diagram (ระบบจัดการส่วนกลาง)}\label{fig:model2}
+\end{figure}
+\clearpage
+\subsection{Use Case Narrative}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% การนำรถเข้าจอด %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{การนำรถเข้าจอด}
+
+\begin{table}[h!]
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & การนำรถเข้าจอด (Park Vehicle) \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) / บุคคลภายนอก(Guest) \\
+    \hline
+    Goal & เพื่อนำรถผ่านไม้กั้นและเข้าจอดในช่องจอดที่กำหนด \\
+    \hline
+    Precondition & ผู้ใช้งานต้องมีการจองในระบบ หรือได้รับสิทธิ์ Visitor เรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานขับรถมาถึงจุดทางเข้า (Barrier Gate)
+        \item ผู้ใช้งานแสดงหลักฐาน (เช่น กดรับ QR Code ที่ตู้ Kiosk หรือระบบอ่านป้ายทะเบียนอัตโนมัติ)
+        \item ระบบตรวจสอบสิทธิ์การเข้าใช้งานจากฐานข้อมูล
+        \item ระบบยืนยันสิทธิ์ถูกต้องและบันทึกเวลาเข้า
+        \item ระบบสั่งเปิดไม้กั้นทางเข้า
+        \item ผู้ใช้งานขับรถผ่านไม้กั้นเข้าไปยังลานจอด
+        \item ระบบตรวจจับว่ารถผ่านไปแล้วและสั่งปิดไม้กั้น
+        \item ระบบอัปเดตสถานะช่องจอดเป็น "ไม่ว่าง"
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    % start=3 คือเริ่มที่เลข 3 ตามขั้นตอนที่มีปัญหาใน Main flow
+    \begin{enumerate}[label=\arabic*a., start=3, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ระบบตรวจสอบไม่พบข้อมูลการจอง หรือสิทธิ์ไม่ถูกต้อง
+        \item ระบบแสดงข้อความแจ้งเตือน "ไม่พบสิทธิ์การเข้าใช้งาน" ที่หน้าจอ
+        \item ไม้กั้นยังคงปิดอยู่
+        \item กลับไปที่ขั้นตอนที่ 2 (เพื่อให้ลองใหม่ หรือติดต่อเจ้าหน้าที่)
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & รถของผู้ใช้งานเข้าจอดในพื้นที่ และสถานะช่องจอดในระบบถูกอัปเดตเรียบร้อยแล้ว \\
+    \hline
+\end{tabular}
+\label{tab:usecase_parking_entry}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% การจองที่จอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{การจองที่จอดรถ}
+\begin{table}[h!]
+\centering
+\renewcommand{\arraystretch}{1.3} 
+\begin{tabular}{p{3.5cm} p{11cm}} 
+    \hline
+    Use Case Name & จองที่จอดรถ \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) / ผู้ใช้งานทั่วไป (User) \\
+    \hline
+    Goal & เพื่อทำการจองช่องจอดรถล่วงหน้าสำหรับการใช้งาน \\
+    \hline
+    Precondition & ผู้ใช้งานต้องเข้าสู่ระบบ (Login) เรียบร้อยแล้ว และเป็นบุคลากร (Staff) / ผู้มาติดต่อ (Visitor)  / ผู้ใช้งานทั่วไป (User) \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานใช้งานเมนู "แผนที่"
+        \item ระบบแสดงแผนที่และสถานะช่องจอด
+        \item ผู้ใช้งานเลือกสถานที่ต้องการ และระบุรายละเอียด ชั้น (Floor), โซน (Zone)
+        \item ผู้ใช้กดปุ่ม "จอง"  ระบบแสดง modal ให้เลือก วันที่-เวลาที่ต้องการเลือก
+        \item ผู้ใช้กดปุ่ม "ตรวจสอบการจองสิทธิ"
+	\item ระบบเรียกฟังก์ชัน "แสดงรายละเอียดการจอง" เพื่อแสดงรายละเอียดการจองให้ผู้ใช้เห็นทันที
+        \item ผู้ใช้งานยืนยันการจอง
+        \item ระบบบันทึกข้อมูลการจองลงในฐานข้อมูล
+
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=4, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ช่องจอดที่เลือกถูกจองไว้แล้ว หรือไม่ว่างในช่วงเวลานั้น
+        \item ระบบแจ้งเตือน "ไม่สามารถเลือกที่จอดได้เนื่องจาก เต็ม!"
+        \item ระบบจะให้ผู้ใช้งานเลือกวันที่และเวลาการจองใหม่
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & ข้อมูลการจองถูกบันทึก และสถานะของช่องจอดในช่วงเวลานั้นถูกเปลี่ยนเป็น "อยู่ระหว่างการจอง" \\
+    \hline
+\end{tabular}
+\label{tab:usecase_booking}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% บันทึกส่วนลดค่าจอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ดันหัวข้อลงไปหน้าใหม่
+%\clearpage 
+
+\subsubsection{บันทึกส่วนลดค่าจอดรถ}
+
+\begin{table}[h!]
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & บันทึกส่วนลดค่าจอดรถ (Record Parking Discount) \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) /  / ผู้ใช้งานทั่วไป (User) / บุคคลภายนอก (Guest) \\
+    \hline
+    Goal & เพื่อบันทึกสิทธิ์ส่วนลดค่าจอดรถจากการใช้บริการร้านค้าหรือโปรโมชันต่างๆ \\
+    \hline
+    Precondition & ผู้ใช้งานต้องมีสถานะการจอดรถอยู่ในระบบ Check-in แล้ว และกำลังเข้าร่วมบริการร้านค้าหรือโปรโมชันต่างๆ \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานเลือกเมนู "ส่วนลดค่าจอดรถ" หรือสแกน QR Code ส่วนลดจากใบเสร็จ
+        \item ผู้ใช้งานกรอกรหัสส่วนลด หรือให้ศูนย์บริการแสดง QR Code ของลูกค้าที่อยู่ในเว็ปแอป
+        \item ระบบตรวจสอบความถูกต้อง
+        \item ระบบยืนยันว่าส่วนลดสามารถใช้งานได้
+        \item ระบบเรียกใช้ "จำนวนชั่วโมงในการจอดฟรี" เพื่อคำนวณและเพิ่มสิทธิ์ส่วนลดเป็นเวลาจอดฟรีให้กับผู้ใช้งาน
+        \item ระบบแสดงผลจำนวนชั่วโมงที่ได้รับฟรี และเวลาการจอดรถฟรีที่เหลือ
+        \item ระบบบันทึกข้อมูลส่วนลดลงในประวัติการจอดรถ
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=3, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item รหัสส่วนลดไม่ถูกต้อง หมดอายุ หรือถูกใช้งานไปแล้ว
+        \item ระบบแจ้งเตือน "ไม่สามารถใช้ส่วนลดได้ เนื่องจากสิทธิ๋ถูกใช้ไปเรียบร้อยแล้ว พร้อมระบุเวลาที่โดนใช้ไป DD-MM-YYYY HH:MM"
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & สิทธิ์ส่วนลดถูกนำไปคำนวณค่าจอดรถ และสถานะค่าบริการได้รับการอัปเดต \\
+    \hline
+\end{tabular}
+\label{tab:usecase_discount}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% ดูสถานที่จอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage 
+
+\subsubsection{ดูสถานที่จอดรถ}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & ดูสถานที่จอดรถ (View Parking Status) \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) / ผู้ใช้งานทั่วไป (User) / บุคคลภายนอก(Guest) \\
+    \hline
+    Goal & เพื่อดูสถานะและตำแหน่งของช่องจอดรถในปัจจุบัน \\
+    \hline
+    Precondition & ผู้ใช้งานเข้าถึงระบบผ่านหน้าเว็บแอปพลิเคชัน ในส่วนนี้ไม่จำเป็นต้อง Login สำหรับ Guest \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานเข้ามาระบบจะแสดงแผนที่ของลานจอดรถ
+        \item ระบบแสดงแผนที่ของลานจอดรถจอดรถทั้งหมด
+        \item ผู้ใช้งานเลือกโซนหรือชั้นที่ต้องการดู
+        \item ระบบเรียก "รายงานจำนวนช่องจอดรถ" เพื่อดึงข้อมูล Real-time ของจำนวนช่องจอดที่ว่างในโซนที่ผู้ใช้เลือก
+        \item ระบบแสดงผลกราฟิกแผนที่ พร้อมระบุสีสถานะและจำนวนช่องว่างคงเหลือ
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=4, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ระบบไม่สามารถเชื่อมต่อกับเซนเซอร์หรือฐานข้อมูลสถานะได้
+        \item ระบบแสดงข้อความ "ไม่สามารถแสดงสถานะล่าสุดได้ (Offline)"
+        \item ระบบแสดงข้อมูลล่าสุดที่แคชไว้พร้อมระบุเวลาอัปเดต
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & ผู้ใช้งานได้รับทราบข้อมูลสถานะที่จอดรถเพื่อประกอบการตัดสินใจในการเลือกช่องจอดรถ \\
+    \hline
+\end{tabular}
+\label{tab:usecase_view_parking}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% จัดการช่องจอดรถรายการโปรด %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{จัดการช่องจอดรถรายการโปรด}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & จัดการช่องจอดรถรายการโปรด (Manage Favorite Spots) \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) / ผู้ใช้งานทั่วไป (User) \\
+    \hline
+    Goal & เพื่อเพิ่ม ลบ หรือแก้ไขรายการช่องจอดรถที่ใช้บ่อย เพื่อความสะดวกรวดเร็วในการจอง \\
+    \hline
+    Precondition & ผู้ใช้งานต้องเข้าสู่ระบบเรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานเลือกเมนู "บันทึกแล้ว"
+        \item ระบบแสดงรายชื่อช่องจอดที่บันทึกไว้ (ถ้ามี)
+        \item ผู้ใช้งานกดปุ่ม "เพิ่มรายการบันทึก" จากช่องจอดที่เลือก หรือกด "ลบ" รายการเดิม
+        \item ระบบบันทึกการเปลี่ยนแปลงลงในฐานข้อมูลส่วนตัวของผู้ใช้
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=4, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item กรณีเพิ่มช่องจอดที่ซ้ำกับที่มีอยู่แล้ว
+        \item ระบบแจ้งเตือน "ยกเลิกรายการบันทึก"
+        \item ระบบยกเลิกการเพิ่ม
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & รายการช่องจอดรถโปรดของผู้ใช้งานได้รับการอัปเดต บันทึกเป็นรายการบันทึก / เลิกบันทึกเป็นรายการบันทึก \\
+    \hline
+\end{tabular}
+\label{tab:usecase_manage_favorites}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% ดูรายการแจ้งเตือน %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\clearpage 
+
+\subsubsection{ดูรายการแจ้งเตือน}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & ดูรายการแจ้งเตือน (View Notifications) \\
+    \hline
+    Actor & บุคลากร (Staff) / ผู้มาติดต่อ (Visitor) / ผู้ใช้งานทั่วไป (User) \\
+    \hline
+    Goal & ผู้ใช้จะได้รับการแจ้งเตือนต่างๆ เช่น สถานะการจอง หรือเตือนเวลาจอดเมื่อใกล้หมดเวลา \\
+    \hline
+    Precondition & ผู้ใช้งานต้องเข้าสู่ระบบและทำรายการจองเรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานกดที่ไอคอน "กระดิ่งแจ้งเตือน" บนหน้าจอหลัก
+        \item ระบบแสดงรายการแจ้งเตือนของผู้ใช้งาน
+        \item ระบบแสดงรายการแจ้งเตือน โดยเรียงจากใหม่สุดไปเก่าสุด
+        \item ผู้ใช้งานเลือกกดดูรายละเอียดของรายการที่ต้องการ
+        \item ระบบแสดงรายละเอียดของแจ้งเตือนนั้นๆอย่างครบถ้วน
+        \item ระบบเปลี่ยนสถานะของรายการนั้นเป็น "อ่านแล้ว" (กระดิ่งแจ้งเตือนจะไม่แสดงปุ่มสีแดงหากผู้ใช้อ่านทุกรายการแจ้งเตือนแล้ว)
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=2, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item กรณีไม่มีรายการแจ้งเตือนเลย
+        \item ระบบแสดงข้อความ "กระดิ่งแจ้งเตือน" (ไม่แสดงปุ่มสีแดง)
+    \end{enumerate}
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*b., start=4, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ผู้ใช้งานต้องการลบการแจ้งเตือน
+        \item ผู้ใช้งานปัดรายการหรือกดปุ่มลบ
+        \item ระบบลบรายการนั้นออกจากรายการแสดงผล
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & ผู้ใช้งานได้รับทราบข้อมูลข่าวสารหรือสถานะล่าสุด และสถานะการอ่านถูกอัปเดต \\
+    \hline
+\end{tabular}
+\label{tab:usecase_view_notifications}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% ดูรายงาน Report ของลานจอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ดันหัวข้อลงไปหน้าใหม่
+\clearpage 
+
+\subsubsection{ดูรายงาน Report ของลานจอดรถ}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & ดูรายงาน Report ของลานจอดรถ (View Parking Report) \\
+    \hline
+    Actor & Admin (ผู้ดูแลระบบ), SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อดูภาพรวมสถิติ, รายได้, และสถานะการใช้งานของลานจอดรถสำหรับการวิเคราะห์และบริหารจัดการ \\
+    \hline
+    Precondition & Admin หรือ  SuperAdmin ต้องเข้าสู่ระบบเรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item Admin เลือกเมนู "หน้าหลัก" หรือ "รายงานและวิเคราะห์"
+        \item ระบบดึงข้อมูลสรุปทางสถิติจากฐานข้อมูล
+        \item ระบบแสดงผล  "สรุปข้อมูลสำคัญ" ได้แก่
+            \begin{itemize}[leftmargin=1.5em, nosep]
+                \item จำนวนลานจอดรถทั้งหมดและที่เพิ่มใหม่
+                \item ที่ว่างขณะนี้ (จำนวนคัน) เทียบกับความจุทั้งหมด
+                \item อัตราการใช้งาน (\%) และแนวโน้มเทียบกับเมื่อวาน
+                \item รายได้วันนี้ (บาท) และแนวโน้มเทียบกับเมื่อวาน
+            \end{itemize}
+        \item ระบบแสดง "กราฟและแผนภูมิ"
+            \begin{itemize}[leftmargin=1.5em, nosep]
+                \item กราฟวงกลมแสดงสัดส่วนประเภทรถ (รถยนต์, มอเตอร์ไซค์, EV)
+                \item กราฟแท่งแสดงแนวโน้มการใช้งานรายวัน/รายเดือน
+            \end{itemize}
+        \item ระบบแสดง "สถานะเรียลไทม์" ของแต่ละลานจอด (เช่น ตึก S2 ว่างกี่ช่อง, ตึก N18 เต็มหรือไม่)
+        \item Admin สามารถใช้งาน "ตัวกรอง" (Filter) เพื่อเลือกดูข้อมูลตามวันที่ (dd/mm/yyyy), ประเภทพาหนะ หรือสถานะ
+        \item ระบบอัปเดตข้อมูลบนหน้าจอตามเงื่อนไขที่ Admin เลือก
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=6, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item กรณีเลือกช่วงเวลาที่ไม่มีข้อมูลการใช้งาน
+        \item ระบบแสดงกราฟว่างเปล่า และแจ้งเตือนว่า "ไม่พบข้อมูลในช่วงเวลาดังกล่าว"
+    \end{enumerate}
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*b., start=2, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ระบบฐานข้อมูลสถิติขัดข้อง
+        \item ระบบแสดงข้อความ "Failed to load dashboard data"
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & Admin ได้รับทราบข้อมูลสรุปผลการดำเนินงานเพื่อนำไปใช้ในการตัดสินใจในอนาคต \\
+    \hline
+\end{tabular}
+\label{tab:usecase_view_report}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% กำหนดค่าระบบจอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% ดันหัวข้อลงไปหน้าใหม่
+\clearpage 
+
+\subsubsection{กำหนดค่าระบบจอดรถ}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3} % เพิ่มความสูงบรรทัดให้ดูไม่อึดอัด
+\begin{tabular}{p{3.5cm} p{11cm}} % กำหนดความกว้าง: คอลัมน์ซ้าย 3.5cm, ขวา 11cm
+    \hline
+    Use Case Name & กำหนดค่าระบบจอดรถ (Configure Parking System Settings) \\
+    \hline
+    Actor & Admin (ผู้ดูแลระบบ), SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อตั้งค่าพารามิเตอร์ต่างๆ ของลานจอดรถ เช่น อัตราค่าบริการ, เวลาเปิด-ปิด และสถานะการเปิดใช้งานของช่องจอดต่างๆ \\
+    \hline
+    Precondition & Admin หรือ SuperAdmin ต้องเข้าสู่ระบบเรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item Admin เลือกเมนู "จัดการข้อมูลที่จอดรถ" จากแถบเมนูด้านซ้าย
+        \item ระบบแสดงรายการลานจอดรถทั้งหมด (เช่น ลานจอดรถ 14 ชั้น S2, อาคาร N16) พร้อมสถานะปัจจุบัน, ราคา, และความจุ
+        \item Admin เลือกกดปุ่ม "แก้ไข" (Edit) ที่รายการที่ต้องการปรับปรุง หรือกด "เพิ่มสถานที่ใหม่"
+        \item ระบบแสดงฟอร์มสำหรับกำหนดค่า
+            \begin{itemize}[leftmargin=1.5em, nosep]
+                \item \textbf{ข้อมูลทั่วไป:} ชื่อสถานที่, ที่อยู่
+                \item \textbf{การใช้งาน:} ประเภทพาหนะที่รองรับ (รถยนต์, EV, มอเตอร์ไซค์)
+                \item \textbf{ความจุ (Capacity):} จำนวนช่องจอดสูงสุด
+                \item \textbf{ค่าบริการ:} ราคาต่อชั่วโมง (เช่น 10 บาท/ชม.)
+                \item \textbf{เวลาทำการ:} เวลาเปิด-ปิด (เช่น 08:00 - 20:00 น.)'
+		\item \textbf{สถานนะลานจอด:} ต้องการปรับเปลี่ยนสถานนะลานจอด
+            \end{itemize}
+        \item Admin ทำการแก้ไขข้อมูลที่ต้องการเปลี่ยนแปลง
+        \item Admin กดปุ่ม "บันทึก"
+        \item ระบบตรวจสอบความถูกต้องของข้อมูล (Validation) และบันทึกลลงฐานข้อมูล
+        \item ระบบแสดงข้อความแจ้งเตือน "บันทึกข้อมูลสำเร็จ" และกลับสู่หน้ารายการ
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=3, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item Admin ต้องการปิดปรับปรุงลานจอดชั่วคราว
+        \item Admin กดปุ่ม "แก้ไข" จากนั้นเปลี่ยนสถานะเป็น "ปิดใช้งาน"
+        \item ระบบอัปเดตสถานะใน Real-time Dashboard เพื่อไม่ให้ User จองเข้ามาได้
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & ค่าการตั้งค่าใหม่ (เช่น ราคาใหม่, สถานะเปิด/ปิด) ถูกนำไปใช้ในระบบทันที \\
+    \hline
+\end{tabular}
+\label{tab:usecase_config_system}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% จัดการสิทธิ์ผู้ใช้งาน %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage 
+
+\subsubsection{จัดการสิทธิ์ผู้ใช้งาน}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{3.5cm} p{11cm}}
+    \hline
+    Use Case Name & จัดการสิทธิ์ผู้ใช้งาน (Manage User Permissions) \\
+    \hline
+    Actor & Admin (ผู้ดูแลระบบ), SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อจัดการบัญชีผู้ใช้งาน, กำหนดบทบาท (Role), และอนุมัติคำขอสิทธิ์การเข้าถึงระบบ \\
+    \hline
+    Precondition & Admin หรือ SuperAdmin ต้องเข้าสู่ระบบเรียบร้อยแล้ว \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item Admin เลือกเมนู "จัดการผู้ใช้งาน"
+        \item ระบบแสดงรายการผู้ใช้งานทั้งหมด พร้อมสถานะ (เช่น ใช้งานอยู่, ระงับ), วันที่หมดอายุ, และประเภทบัญชี
+        \item Admin ค้นหาชื่อผู้ใช้งานที่ต้องการ หรือใช้ตัวกรอง (Filter) เพื่อดูเฉพาะกลุ่ม เช่น พนักงานภายนอก, พนักงานประจำ
+        \item Admin เลือกกดปุ่ม "แก้ไข" (Edit) ที่รายการที่ต้องการปรับปรุง:
+            \begin{itemize}[leftmargin=1.5em, nosep]
+                \item \textbf{แก้ไขข้อมูล:} ประเภทบัญชี, หรือสถานะบัญชี, วันที่หมดอายุ
+                \item \textbf{ปรับประเภทบัญชี:} เปลี่ยน Role เช่น จาก "Invite  admin" เป็น "รปภ. (Check admin)," แต่ต้องได้รับการอนุมัติจาก Superadmin
+                \item \textbf{ระงับ/ลบ:} เปลี่ยนสถานะเป็น "ระงับ" หรือลบบัญชีออกจากระบบ
+            \end{itemize}
+        \item ระบบแสดงหน้าต่างยืนยันการทำรายการ
+        \item Admin กดยืนยัน
+        \item ระบบบันทึกข้อมูลและส่งข้อมูลอัปเดตสถานะไปยังหน้า "ขออนุมัติสิทธิ"
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=1, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item \textbf{กรณีจัดการคำขออนุญาตสิทธิ์ (Permission Request Flow)}
+        \item Superadmin เลือกเมนู "ขออนุญาตสิทธิ์" (Permission Requests)
+        \item ระบบแสดงรายการคำขอที่สถานะเป็น "รออนุมัติ" (Pending)
+        \item Superadmin ตรวจสอบรายละเอียดของผู้ขอใช้สิทธิ์
+        \item Superadmin กดปุ่ม "อนุมัติ" (Approve) หรือ "ไม่อนุมัติ" (Reject)
+        \item ระบบส่งการแจ้งเตือนผลการพิจารณาไปยังผู้ใช้งานคนนั้น
+        \item ระบบบันทึกข้อมูลและส่งข้อมูลอัปเดตสถานะไปยังฐานข้อมูล
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & สิทธิ์การเข้าใช้งานในระบบต่างๆของผู้ใช้ถูกปรับปรุงให้ตรงกับปัจจุบัน \\
+    \hline
+\end{tabular}
+\label{tab:usecase_manage_permission}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% ควบคุมไม้กั้นทางเข้า-ออก %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ดันหัวข้อลงไปหน้าใหม่
+\clearpage 
+
+\subsubsection{ควบคุมไม้กั้นทางเข้า-ออก}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{3.5cm} p{11cm}}
+    \hline
+    Use Case Name & ควบคุมไม้กั้นทางเข้า-ออก (Control Barrier Gate) \\
+    \hline
+    Actor & Check admin (เจ้าหน้าที่หน้างาน), Admin (ผู้ดูแลระบบ), SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อสั่งการเปิดหรือปิดไม้กั้นด้วยระบบ Manual ในกรณีที่ระบบอัตโนมัติไม่ทำงาน หรือมีเหตุฉุกเฉิน \\
+    \hline
+    Precondition & ต้องเข้าสู่ระบบและมีสิทธิ์ในการเข้าถึงเมนูควบคุมอุปกรณ์ \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item เลือกเมนู "สถานะเรียลไทม์"
+        \item ระบบแสดงรายชื่อจุดเข้า-ออกและสถานะปัจจุบันของไม้กั้น (Open/Closed)
+        \item เลือกจุดที่ต้องการควบคุม
+        \item กดปุ่มคำสั่ง "ควบคุมไม้กั้นแบบ Manual"
+        \item ระบบแสดงหน้าต่างยืนยัน และขอให้ระบุเหตุผลในการสั่งการ เช่น ป้ายทะเบียนอ่านไม่ออก, เหตุการณ์ฉุกเฉิน
+        \item ระบบส่งสัญญาณไปยังอุปกรณ์ควบคุมไม้กั้น (Gate Controller) เพื่้อให้ไม้กั้นทำตามคำสั่ง
+        \item ไม้กั้นทำงานตามคำสั่ง
+        \item ระบบบันทึก Action Log ลงในฐานข้อมูล
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=7, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item อุปกรณ์ไม้กั้นไม่ตอบสนอง หรือขาดการเชื่อมต่อ (Device Offline)
+        \item ระบบแจ้งเตือน "ไม่สามารถเชื่อมต่ออุปกรณ์ได้ กรุณาตรวจสอบการเชื่อมต่อ"
+        \item ผู้ใช้งานต้องทำการตรวจสอบและ ทำการควบคุมที่หน้างาน
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & การเปิด-ปิดของ ไม้กั้นเปลี่ยนแปลงตามคำสั่ง และ Action Log ถูกบันทึกไว้ตรวจสอบย้อนหลัง \\
+    \hline
+\end{tabular}
+\label{tab:usecase_control_barrier}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% จัดการสถานะช่องจอดรถ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\subsubsection{จัดการสถานะช่องจอดรถ}
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{3.5cm} p{11cm}}
+    \hline
+    Use Case Name & จัดการสถานะช่องจอดรถ (Manage Parking Slot Status) \\
+    \hline
+    Actor & Check admin (เจ้าหน้าที่หน้างาน), Admin (ผู้ดูแลระบบ), SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อเปลี่ยนสถานะของช่องจอดรถเฉพาะจุดแบบ Manual\\
+    \hline
+    Precondition & ต้องเข้าสู่ระบบและมีสิทธิ์จัดการสถานะช่องจอดรถ \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item เลือกเมนู "สถานะเรียลไทม์"
+        \item ระบบแสดงสถานะของช่องจอดรถทุกช่องจอด
+        \item ผู้ดูแลคลิกเลือกสถานที่ต้องการ และระบุรายละเอียด ชั้น (Floor), โซน (Zone),ช่องจอด (Slot) 
+        \item ผู้ดูแลเลือกสถานะใหม่ที่ต้องการ เช่น เปลี่ยนเป็น "ปิดซ่อมแซม" หรือ "จอง VIP"
+        \item ผู้ใช้งานกดยืนยันการเปลี่ยนสถานะ
+        \item ระบบอัปเดตสถานะในฐานข้อมูล
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=5, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item \textbf{กรณีช่องจอดนั้นมีรถจอดอยู่จริง แต่ระบบขึ้นว่าว่าง}
+        \item ผู้ดูแลเลือกเปลี่ยนสถานะเป็น "ไม่ว่าง"
+        \item ระบบบันทึกเวลาเริ่มจอด (Manual Check-in) เพื่อเริ่มคำนวณค่าบริการ พร้อมค่าปรับ
+    \end{enumerate}
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*b., start=8, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item การอัปเดตล้มเหลวเนื่องจากมี User กดจองช่องนั้นพอดี
+        \item ระบบแจ้งเตือน "เนื่องจากช่องจอดถูกจองแล้ว ผู้ดูแลต้องแจ้งผู้ใช้งานให้ทราบก่อน!"
+        \item ระบบแสดงหน้าต่างยืนยัน และขอให้ระบุเหตุผลในการสั่งการ
+	\item ผู้ใช้งานกดยืนยันการเปลี่ยนสถานะ
+        \item ระบบอัปเดตสถานะในฐานข้อมูล
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & สถานะช่องจอดถูกต้องตรงตามความเป็นจริงหน้างาน \\
+    \hline
+\end{tabular}
+\label{tab:usecase_manage_slot_status}
+\end{table}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% มอบสิทธิ์ Visitor ให้ Guest %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ดันหัวข้อลงไปหน้าใหม่
+\clearpage 
+
+\subsubsection{มอบสิทธิ์ Visitor ให้ Guest}
+
+\begin{table}[h!] 
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{p{3.5cm} p{11cm}}
+    \hline
+    Use Case Name & มอบสิทธิ์ Visitor ให้ Guest (Grant Visitor Privileges) \\
+    \hline
+    Actor & Invite-Admin, SuperAdmin (ผู้ดูแลระบบขั้นสูง) \\
+    \hline
+    Goal & เพื่อลงทะเบียนและมอบสิทธิ์การเข้าจอดรถชั่วคราวให้กับบุคคลภายนอก (Guest) ที่มาติดต่องานโดยเฉพาะ \\
+    \hline
+    Precondition & เจ้าหน้าที่ต้องเข้าสู่ระบบเรียบร้อยแล้ว และผู้มาติดต่อมีชื่อในระบบลานจอดรถ \\
+    \hline
+    Main success scenario & 
+    \vspace{-0.5em} 
+    \begin{enumerate}[leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item เจ้าหน้าที่เลือกเมนู "จัดการผู้ใช้งาน"
+        \item เจ้าหน้าที่กรอกข้อมูลของ Guest (เช่น ชื่อ-นามสกุล, เบอร์โทรศัพท์, ทะเบียนรถ, และวัตถุประสงค์การมาติดต่อ)
+        \item เจ้าหน้าที่ระบุระยะเวลาที่อนุญาตให้จอด เช่น 2 ชั่วโมง, หรือตลอดวัน
+        \item ระบบตรวจสอบความถูกต้องของข้อมูล
+        \item เจ้าหน้าที่กดยืนยันการมอบสิทธิ์
+	\item ระบบแสดงหน้าต่างยืนยันการทำรายการ
+        \item ระบบบันทึกข้อมูลทะเบียนรถเข้า Whitelist
+        \item ระบบแสดงผลการลงทะเบียนสำเร็จและแสดงรายละเอีนดผู้ใช้งาน สถานะ, วันที่หมดอายุ, และประเภทบัญชี
+        \item ระบบบันทึกข้อมูลและส่งข้อมูลอัปเดตสถานะไปยังหน้า "ขออนุมัติสิทธิ"
+    \end{enumerate} 
+    \\
+    \hline
+    Extensions (a) & 
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*a., start=4, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item \textbf{กรณีทะเบียนรถติด Blacklist}
+        \item ระบบแจ้งเตือน "ทะเบียนรถนี้อยู่ในบัญชีดำ ไม่อนุญาตให้เข้าพื้นที่"
+        \item เจ้าหน้าที่แจ้งผู้มาติดต่อและปฏิเสธการมอบสิทธิ์
+    \end{enumerate}
+    \vspace{-0.5em}
+    \begin{enumerate}[label=\arabic*b., start=6, leftmargin=*, nosep, after=\vspace{0.5em}]
+        \item ระบบไม่สามารถอัปเดตสถานะ "อนุมัติสิทธิ"
+        \item ระบบแจ้งเตือนข้อผิดพลาด
+        \item เจ้าหน้าที่แจ้งผู้ที่เกี่ยวข้องและใช้ระบบ ส่วนลดค่าจอด เพื่อแก้ไขระบบที่ไม่สามารถทำงานได้
+    \end{enumerate}
+    \\
+    \hline
+    Postcondition & Guest ได้รับสิทธิ์ในการนำรถเข้าจอดตามระยะเวลาที่กำหนด และข้อมูลการเข้าออกถูกบันทึกไว้ \\
+    \hline
+\end{tabular}
+\label{tab:usecase_grant_visitor}
+\end{table}
+\clearpage
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% สถาปัตยกรรมระบบ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{สถาปัตยกรรมระบบ}
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Diagram/FastPass Diagram-System Architecture.pdf}}
+\caption{สถาปัตยกรรมระบบ}\label{fig:Explore Page}
+\end{figure}
+\clearpage
+
+\section{Sequence Diagram}
+\subsection{User Sequence Diagram}
+% ==========================================================
+% 1. Book Parking
+% ==========================================================
+\subsubsection{Book Parking Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Book Parking(edit).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Book Parking(edit)}.png}}
+    \caption{Book Parking Sequence Diagram}
+    \label{fig:BookParking}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การจองที่จอดรถสำหรับผู้ใช้งานที่ลงทะเบียน (Registered User)
+\begin{enumerate}
+    \item ผู้ใช้งาน (Registered User) กดเลือกเมนู "จองที่จอดรถ" (Select Booking) ผ่านทาง User WebApp
+    \item User ส่งข้อมูลวันที่และเวลาที่ผู้ใช้ต้องการไปยัง Booking Service เพื่อตรวจสอบความว่าง
+    \item Booking Service ทำการ Query ข้อมูลจาก Database เพื่อหาช่องจอดที่ว่าง (Empty Slots) และส่งรายการกลับไปยัง User WebApp เพื่อแสดงผล
+    \item ผู้ใช้งานเลือกช่องจอดที่ต้องการและกดยืนยันการจอง (Confirm Booking)
+    \item หากมีการชำระเงิน User WebApp จะเชื่อมต่อกับ Payment Gateway เพื่อดำเนินการตัดเงินและรับยืนยันผลการชำระ
+    \item User ส่งคำสั่งบันทึกการจองไปยัง Booking Service ซึ่งจะทำการบันทึกลง Database
+    \item ระบบจะทำการเรียกใช้งานกระบวนการย่อย "Show Booking Details" (Sub) เพื่อเตรียมข้อมูลตั๋ว
+    \item สุดท้าย Booking Service ส่งข้อมูลรายละเอียดการจองกลับมายัง User WebApp เพื่อแสดง QR Code หรือตั๋วการจองให้ผู้ใช้งานเห็น
+\end{enumerate}
+
+% ==========================================================
+% 2. Show Booking Details (Sub)
+% ==========================================================
+\subsubsection{Show Booking Details Sub Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Show Booking Details (sub).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Show Booking Details (sub)}.png}}
+    \caption{Show Booking Details Sub Sequence Diagram}
+    \label{fig:ShowBookingDetails}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การแสดงรายละเอียดการจอง (Sub - ส่วนขยายของ Book Parking)
+\begin{enumerate}
+    \item User WebApp หรือระบบเรียกขอรายละเอียดการจองโดยส่ง BookingID ไปยัง Booking Service
+    \item Service ค้นหาข้อมูล (วันที่, เวลา, ช่องจอด, ทะเบียนรถ) จาก Database
+    \item Service ส่ง BookingID ไปยัง QR Generator เพื่อสร้างรูปภาพ QR Code
+    \item Service นำข้อมูลการจองรวมกับรูป QR Code ส่งกลับไปยัง User App เพื่อเรนเดอร์เป็นตั๋วการจอง (Booking Ticket UI) บนหน้าจอ
+\end{enumerate}
+
+\clearpage % ขึ้นหน้าใหม่ถ้าเนื้อหาแน่นเกินไป
+
+% ==========================================================
+% 3. Notifications
+% ==========================================================
+\subsubsection{Notifications Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Notifications.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Notifications}.png}}
+    \caption{Notifications Sequence Diagram}
+    \label{fig:Notifications}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} ระบบแจ้งเตือน (แบ่งเป็น 2 กรณี: การแจ้งเตือนอัตโนมัติ และ การดูรายการแจ้งเตือน)
+\begin{enumerate}
+    \item \textbf{กรณี Push Notification (แจ้งเตือนอัตโนมัติ):} เมื่อ System Timer หรือ Event ตรวจพบเงื่อนไข (เช่น ใกล้หมดเวลา หรือ สถานะเปลี่ยน) จะส่ง Trigger ไปยัง Notification Service เพื่อยิง Push Notification ไปยัง User WebApp ให้แสดง Pop-up แจ้งเตือนบนหน้าจอของผู้ใช้งาน
+    \item \textbf{กรณี View Notification List (ดูรายการแจ้งเตือน):} ผู้ใช้งานกดที่ไอคอนกระดิ่งแจ้งเตือนบน User WebApp ระบบจะส่งคำขอประวัติการแจ้งเตือนไปยัง Notification Service เพื่อดึงข้อมูล Log จากนั้นส่งรายการกลับมาแสดงผลบนหน้าจอรายการแจ้งเตือน
+\end{enumerate}
+\clearpage % ขึ้นหน้าใหม่ถ้าเนื้อหาแน่นเกินไป
+% ==========================================================
+% 4. Specific Notifications (Sub)
+% ==========================================================
+\subsubsection{Specific Notifications Sub Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Specific Notifications (sub).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Specific Notifications (sub)}.png}}
+    \caption{Specific Notifications Sub Sequence Diagram}
+    \label{fig:SpecificNotifications}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} รายละเอียดการทำงานของระบบแจ้งเตือนย่อย (Sub)
+\begin{enumerate}
+    \item \textbf{กรณีแจ้งเตือนสถานะการจอง (Notify Booking Status):} เมื่อ Booking System อัปเดตสถานะการจองใน Database สำเร็จ จะทำการ Trigger ไปยัง Notification Service ว่า "Status Changed" ระบบจะส่ง Push Notification แจ้งผู้ใช้ว่า "การจองสำเร็จ"
+    \item \textbf{กรณีแจ้งเตือนใกล้หมดเวลา (Notify Near Expiry):} System Timer (Cron) จะ Query หาการจองที่เหลือเวลาน้อยกว่า 15 นาทีจาก Database จากนั้นจะวนลูป (Loop) ส่ง Trigger ไปยัง Notification Service สำหรับผู้ใช้แต่ละคน เพื่อส่ง Push Notification แจ้งเตือนว่า "ที่จอดรถกำลังจะหมดเวลาใน 15 นาที"
+\end{enumerate}
+
+\clearpage
+
+% ==========================================================
+% 5. Parking Operation
+% ==========================================================
+\subsubsection{Parking Operation Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Parking Operation.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Parking Operation}.png}}
+    \caption{Parking Operation Sequence Diagram}
+    \label{fig:ParkingOperation}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} ขั้นตอนการนำรถเข้าจอด (Parking Operation)
+\begin{enumerate}
+    \item ผู้ขับขี่ (Driver) ขับรถมาถึงทางเข้าและหยุดที่หน้าไม้กั้น/กล้องอ่านป้าย (Barrier/Camera)
+    \item อุปกรณ์ Hardware อ่านป้ายทะเบียนหรือตั๋ว และส่งข้อมูลไปยัง Parking System
+    \item Parking System ตรวจสอบและบันทึกเวลาเข้า (Entry Time) ลงใน Database เมื่อสำเร็จจะส่งคำสั่งเปิดไม้กั้นไปยัง Hardware
+    \item ไม้กั้นเปิดออก ผู้ขับขี่ขับรถเข้าสู่ลานจอด
+    \item เมื่อ Sensor ตรวจจับได้ว่ารถผ่านเข้าไปแล้ว Hardware จะส่งสัญญาณให้ System รับทราบเพื่อสั่งปิดไม้กั้นลง
+\end{enumerate}
+
+% ==========================================================
+% 6. Record Discount
+% ==========================================================
+\subsubsection{Record Discount Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Record Discount.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Record Discount}.png}}
+    \caption{Record Discount Sequence Diagram}
+    \label{fig:RecordDiscount}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การบันทึกส่วนลดค่าจอดรถ (Record Discount)
+\begin{enumerate}
+    \item พนักงานหรือผู้ใช้งาน (Staff/User) กรอกโค้ดส่วนลดหรือสแกนคูปองที่เครื่อง Payment Terminal
+    \item Terminal ส่งรหัสไปตรวจสอบที่ Discount Service
+    \item Discount Service ดึงเงื่อนไขโปรโมชั่น (Promotion Rules) จาก Database
+    \item Service ทำการเรียกกระบวนการย่อย "Calculate Free Hours" (Sub) เพื่อคำนวณชั่วโมงที่ได้รับฟรีตามยอดซื้อหรือเงื่อนไข
+    \item Service ส่งยอดเงินสุทธิที่คำนวณแล้วกลับไปยัง Terminal เพื่อแสดงผลให้ผู้ใช้งานทราบ
+\end{enumerate}
+
+% ==========================================================
+% 7. Calculate Free Hours (Sub)
+% ==========================================================
+\subsubsection{Calculate Free Hours Sub Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Calculate Free Hours (sub).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Calculate Free Hours (sub)}.png}}
+    \caption{Calculate Free Hours Sub Sequence Diagram}
+    \label{fig:CalculateFreeHours}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การคำนวณชั่วโมงจอดฟรี (Sub - ส่วนขยายของ Record Discount)
+\begin{enumerate}
+    \item Main System (เช่น Payment System) ส่งยอดใบเสร็จหรือโค้ดมายัง Discount Service เพื่อคำนวณ
+    \item Service ดึงกฎโปรโมชั่นจาก Database มาตรวจสอบเทียบกับ Input ที่ได้รับ
+    \item Service ทำการประมวลผล Logic ภายใน (เช่น ยอดซื้อ 500 บาท ฟรี 1 ชม.) เพื่อให้ได้ตัวแปร "FreeHours"
+    \item Service ส่งค่าจำนวนชั่วโมงฟรีที่คำนวณได้กลับไปยัง Main System เพื่อนำไปหักลบค่าจอดรถต่อไป
+\end{enumerate}
+
+\clearpage
+
+% ==========================================================
+% 8. View Parking Status
+% ==========================================================
+\subsubsection{View Parking Status Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: View Parking Status (edit).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/View Parking Status (edit)}.png}}
+    \caption{View Parking Status Sequence Diagram}
+    \label{fig:ViewParkingStatus}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การดูสถานะที่จอดรถ (View Parking Status)
+\begin{enumerate}
+    \item ผู้ใช้งาน (User) เปิดดูแผนที่ลานจอดรถบน WebApp
+    \item WebApp ส่งคำขอข้อมูลสถานะไปยัง Parking Service
+    \item Service ดึงข้อมูลสถานะของทุกช่องจอด (All Slots Status) จาก Database
+    \item Service ทำการเรียกกระบวนการย่อย "Report Slot Count" (Sub) เพื่อประมวลผลนับจำนวนช่องที่ว่าง (สีเขียว)
+    \item Service ส่งข้อมูลแผนที่พร้อมจำนวนช่องว่างกลับไปให้ WebApp แสดงผลเป็นแผนที่ที่มีสีระบุสถานะ (เขียว/แดง)
+\end{enumerate}
+
+% ==========================================================
+% 9. Report Slot Count (Sub)
+% ==========================================================
+\subsubsection{Report Slot Count Sub Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Report Slot Count(sub).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Report Slot Count(sub)}.png}}
+    \caption{Report Slot Count Sub Sequence Diagram}
+    \label{fig:ReportSlotCount}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การรายงานจำนวนช่องจอดรถ (Sub - ส่วนขยายของ View Parking Status)
+\begin{enumerate}
+    \item User WebApp หรือระบบหลักร้องขอสรุปข้อมูลที่จอดรถ (Parking Summary)
+    \item Parking Service ดึงข้อมูล List รายการช่องจอดทั้งหมดพร้อมสถานะจาก Database
+    \item Service ทำการวนลูป (Loop) ข้อมูลเพื่อทำการนับจำนวน (Aggregation Logic) โดยนับยอดรวม (Total) และนับเฉพาะช่องที่มีสถานะ 'Available' (Free)
+    \item Service ส่ง Object ผลรวม (เช่น Total: 100, Free: 20) กลับไปยัง User WebApp เพื่อนำไปอัปเดตตัวเลขบนหน้าจอ UI
+\end{enumerate}
+
+% ==========================================================
+% 10. Manage Favorites
+% ==========================================================
+\subsubsection{Manage Favorites Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Manage Favorites(edit).png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Manage Favorites(edit)}.png}}
+    \caption{Manage Favorites Sequence Diagram}
+    \label{fig:ManageFavorites}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การจัดการรายการช่องจอดโปรด (Manage Favorites)
+\begin{enumerate}
+    \item ผู้ใช้งาน (Registered User) เลือกช่องจอดที่ต้องการ (เช่น A-01) บน Mobile WebApp แล้วกดปุ่ม "Add to Favorites"
+    \item WebApp ส่งคำขอเพิ่มรายการโปรดไปยัง User Profile Service
+    \item Service ทำการอัปเดตข้อมูล Profile ของผู้ใช้นั้นลงใน Database
+    \item เมื่อ Database ยืนยันความสำเร็จ Service จะแจ้งสถานะกลับไปยัง App
+    \item WebApp แสดงผลไอคอนรูปดาว (Star Icon) ที่ช่องจอดนั้นเพื่อยืนยันว่าได้เป็นรายการโปรดแล้ว
+\end{enumerate}
+
+% ==========================================================
+% เริ่มส่วน Admin Sequence Diagram
+% ==========================================================
+\subsection{Admin Sequence Diagram}
+
+% ==========================================================
+% 1. Configure Parking System
+% ==========================================================
+\subsubsection{Configure Parking System Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Configure Parking System.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/Configure Parking System}.png}}
+    \caption{Configure Parking System Sequence Diagram}
+    \label{fig:ConfigureParkingSystem}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} ผู้ดูแลระบบตั้งค่าระบบลานจอดรถ
+\begin{enumerate}
+    \item ผู้ดูแลระบบ กดเลือกเมนู `System Settings' ที่หน้าจอตั้งค่า
+    \item หน้าจอ Settings UI จะทำการส่งคำขอข้อมูลการตั้งค่าปัจจุบันไปยัง Backend API โดย API จะดึงข้อมูลจากฐานข้อมูลเพื่อส่งกลับมาแสดงผล
+    \item เมื่อผู้ดูแลระบบทำการแก้ไขค่าต่างๆ เรียบร้อยแล้ว จะทำการกดยืนยัน
+    \item Backend API รับข้อมูลการตั้งค่าใหม่และทำการบันทึก (Save) ลงในฐานข้อมูล
+    \item เมื่อฐานข้อมูลยืนยันการบันทึกสำเร็จ Backend API จะส่งสถานะกลับมายัง Settings UI เพื่อแสดงหน้าต่างแจ้งเตือนความสำเร็จแก่ผู้ดูแลระบบ
+\end{enumerate}
+
+% ==========================================================
+% 2. View Report
+% ==========================================================
+\subsubsection{View Report Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์ในโฟลเดอร์คือ View Parking Report.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/View Parking Report}.png}}
+    \caption{View Report Sequence Diagram}
+    \label{fig:ViewReport}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} ผู้ดูแลระบบดูรายงานสรุป
+\begin{enumerate}
+    \item ผู้ดูแลระบบเลือกช่วงวันที่ที่ต้องการดูข้อมูลในหน้า Dashboard UI
+    \item Dashboard UI ส่งคำขอข้อมูลรายงานไปยัง Report Service
+    \item Report Service ทำการดึงข้อมูลดิบ (Raw Data) เกี่ยวกับการจอดและรายได้จากฐานข้อมูล
+    \item Report Service ทำการคำนวณและสร้างกราฟสรุปข้อมูล จากนั้นส่งข้อมูลกลับไปยัง Dashboard UI
+    \item Dashboard UI แสดงผลกราฟและตารางสรุปข้อมูลให้แก่ผู้ดูแลระบบ
+\end{enumerate}
+
+\clearpage
+
+% ==========================================================
+% 3. Control Barrier Gate
+% ==========================================================
+\subsubsection{Control Barrier Gate Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Control Barrier Gate.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/Control Barrier Gate}.png}}
+    \caption{Control Barrier Gate Sequence Diagram}
+    \label{fig:ControlBarrierGate}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} เจ้าหน้าที่สั่งเปิดไม้กั้น
+\begin{enumerate}
+    \item เจ้าหน้าที่ (Check Admin) กดปุ่ม `Manual Open' ที่แอปพลิเคชันควบคุม (Control App)
+    \item Control App ส่งคำสั่งเปิดไม้กั้นไปยัง Server
+    \item Server ทำการตรวจสอบสิทธิ์ (Validate Permission) หากถูกต้องจะส่งสัญญาณสั่งเปิดไปยังไม้กั้น (Barrier Gate)
+    \item เมื่อไม้กั้นเปิดขึ้นสำเร็จ จะส่งสถานะ (Status: Opened) กลับมายัง Server เพื่ออัปเดตข้อมูล
+    \item Control App แสดงสถานะ `Opened' (ไฟเขียว) บนหน้าจอเพื่อให้เจ้าหน้าที่รับทราบ
+\end{enumerate}
+\clearpage % ขึ้นหน้าใหม่ถ้าเนื้อหาแน่นเกินไป
+% ==========================================================
+% 4. Manage Parking Slot Status
+% ==========================================================
+\subsubsection{Manage Parking Slot Status Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์: Manage Parking Slot Status.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/Manage Parking Slot Status}.png}}
+    \caption{Manage Parking Slot Status Sequence Diagram}
+    \label{fig:ManageParkingSlotStatus}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การจัดการสถานะช่องจอด
+\begin{enumerate}
+    \item เจ้าหน้าที่ (Check Admin) คลิกเลือกช่องจอด (เช่น A-01) บนหน้าแผนที่ (Parking Map UI) ระบบจะแสดงหน้าต่างตัวเลือกสถานะ
+    \item เจ้าหน้าที่เลือกสถานะ `Maintenance'
+    \item Parking Map UI ส่งคำขออัปเดตสถานะช่องจอดไปยัง Parking System
+    \item Parking System ทำการบันทึกสถานะใหม่ลงฐานข้อมูล และส่งยืนยันกลับเมื่ออัปเดตสำเร็จ
+    \item Parking Map UI ทำการรีเฟรชข้อมูลแผนที่ และเปลี่ยนสีช่องจอดเป็นสีเทาหรือแดงเพื่อแสดงสถานะใหม่แก่เจ้าหน้าที่
+\end{enumerate}
+
+\clearpage
+
+% ==========================================================
+% 5. Invite Guest (Visitor)
+% ==========================================================
+\subsubsection{Invite Guest (Visitor) Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์ในโฟลเดอร์คือ Invite Visitor.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/Invite Visitor}.png}}
+    \caption{Invite Guest (Visitor) Sequence Diagram}
+    \label{fig:InviteGuest}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การเชิญผู้มาติดต่อ (Visitor)
+\begin{enumerate}
+    \item ผู้มีสิทธิ์เชิญ (Invite-Admin) กรอกข้อมูลผู้มาติดต่อ (ชื่อ, ทะเบียนรถ, วันที่) ในหน้าลงทะเบียน
+    \item ระบบทำการตรวจสอบโควตา กับฐานข้อมูล หากสถานะว่างอยู่ จะดำเนินการต่อ
+    \item Registration Web ทำการบันทึกข้อมูลลงฐานข้อมูลและสร้าง QR Code สำหรับผ่านเข้าออก
+    \item ระบบส่งคำสั่งไปยัง Notification Service เพื่อส่งคำเชิญผ่านทาง Email หรือ SMS ไปยังผู้มาติดต่อ (Guest) พร้อมแนบ QR Code
+    \item เมื่อส่งสำเร็จ หน้า Registration Web จะแสดงข้อความแจ้งเตือน `Invitation Sent' ให้แก่ผู้เชิญทราบ
+\end{enumerate}
+\clearpage % ขึ้นหน้าใหม่ถ้าเนื้อหาแน่นเกินไป
+% ==========================================================
+% 6. Manage User Permissions
+% ==========================================================
+\subsubsection{Manage User Permissions Sequence Diagram}
+
+\begin{figure}[H]
+    \centering
+    \setlength{\fboxrule}{0.2mm}
+    \setlength{\fboxsep}{5pt}
+    % ชื่อไฟล์มีคำผิด Mange ตามต้นฉบับ: Mange User Permissions.png
+    \fbox{\includegraphics[width=0.9\textwidth]{{./Sequence Diagarm/Admin/Mange User Permissions}.png}}
+    \caption{Manage User Permissions Sequence Diagram}
+    \label{fig:ManageUserPermissions}
+\end{figure}
+
+\noindent \textbf{สถานการณ์:} การจัดการสิทธิ์ผู้ใช้งาน
+\begin{enumerate}
+    \item ผู้ดูแลระบบ (Admin) ค้นหาและเลือกรายชื่อผู้ใช้งานที่ต้องการจัดการในหน้าจัดการผู้ใช้งาน
+    \item User Management UI จะทำการส่งคำขอรายละเอียดและบทบาทของผู้ใช้งานไปยัง User Service เพื่อดึงข้อมูลจากฐานข้อมูลและนำกลับมาแสดงผลสิทธิ์การใช้งานปัจจุบันบนหน้าจอ
+    \item ผู้ดูแลระบบทำการแก้ไขบทบาทหรือสิทธิ์การใช้งาน (เช่น การมอบสิทธิ์ Manager) และกดยืนยันการเปลี่ยนแปลง
+    \item User Service รับข้อมูลการเปลี่ยนแปลงและทำการอัปเดตตารางบทบาทผู้ใช้งานในฐานข้อมูล
+    \item เมื่อฐานข้อมูลยืนยันการบันทึกสำเร็จ User Service จะส่งสถานะกลับมายังหน้าจอ User Management UI เพื่อแสดงข้อความแจ้งเตือนความสำเร็จแก่ผู้ดูแลระบบ
+\end{enumerate}
+\clearpage % ขึ้นหน้าใหม่ถ้าเนื้อหาแน่นเกินไป
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% ความคืบหน้า และงานในอนาคต %%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Wireframe}
+\emph{ เซ็กซ์เคลมแจ๊กพอตหน่อมแน้มเห่ย เฟอร์นิเจอร์ สเก็ตช์โรลออนอันเดอร์ ไฮแจ็คแจ็กเก็ตสุริยยาตร์ เปียโน โปรโมเตอร์โบรกเกอร์แอพพริคอทเครป โทรโข่ง สคริปต์เยอร์บีร่าเลดี้ สเตอริโอดอกเตอร์แล็บเวสต์เปราะบาง ซิตี้เพลซ เชอร์รี่โซน พริตตี้เซ็นเซอร์สุนทรีย์อิเลียดแบ็กโฮ สต็อกสโลว์แซ็กซังเต บูติกโยโย่ซิมโฟนี่คอนเซ็ปต์ เลกเชอร์ มั้งเปราะบางแครกเกอร์
+แพนงเชิญ โค้ชซ้อฟลุตแฟรี่เต๊ะ ควีนแฟนตาซีแรลลี่ซีนีเพล็กซ์จูน โฟนคอร์รัปชันการันตีความหมายบ๋อย โปรเจกต์มอยส์เจอไรเซอร์สวีทล็อบบี้ แอดมิชชั่นป๋อหลอแอปเปิ้ลไอซ์เป็นไง คอนเซ็ปต์คอร์รัปชั่น เดบิตปัจเจกชนเนอะรุสโซไฮเวย์ รีทัชแล็บรัมคาสิโนฟลุท โยเกิร์ตคาแรคเตอร์ไมเกรนรูบิคตนเอง เลคเชอร์ซิ่งกุนซือคอรัปชัน คอร์รัปชั่น ชิฟฟอนสไตรค์สคริปต์ ฟินิกซ์ช็อปปิ้งวิทย์โพสต์เลดี้ แชมปิยองเพียบแปร้แคนูอาข่าไฮเอนด์ สต๊อคแมชีนหม่านโถวมิวสิคแจม }
+
+\subsection{หน้าสำรวจ (Explore Page)}
+แสดงแผนที่ลานจอดรถแบบ Interactive Map พร้อมสัญลักษณ์บอกสถานะต่างๆ เช่น จำนวนที่ว่าง เต็ม ปิด จำนวนที่จอด
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 2/Explore Page.png}}
+\caption{หน้าสำรวจ Explore Page}\label{fig:Explore Page}
+\end{figure}
+
+
+\subsection{หน้าการจอง (Reserve Location Page)}
+แสดงรายละเอียดการจองสถานที่ลานจอด โดยผู้ใช้สามารถกำหนดจุดจอด, เลือกช่วงวันที่/เวลาเข้า-ออก, ดูจำนวนที่นั่งว่าง และดำเนินการจองต่อได้อย่างชัดเจน
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/Reserve Location Page.png}}
+\caption{หน้าการจอง (Reserve Location Page)}\label{fig:Reserve Location Page}
+\end{figure}
+
+\clearpage
+\subsection{หน้าบันทึกแล้ว (Bookmark Page)}
+แสดงรายการทั้งหมดที่ ผู้ใช้งานบันทึกเอาไว้ เผื่อเพิ่มความสะดวกรวดเร็วในการหาสถานที่สำหรับการใช้งาน
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 2/Bookmark Page.png}}
+\caption{หน้าบันทึกแล้ว (Bookmark Page)}\label{fig:Bookmark Page}
+\end{figure}
+
+\subsection{หน้าล่าสุด (History Page)}
+แสดงประวัติการใช้งานทั้งหมด โดยแบ่งเป็น 3 รายการ ได้แก่ กำลังดำเนินการ, เสร็จสิ้น และยกเลิก/ล้มเหลว 
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/History Page.png}}
+\caption{หน้าล่าสุด (History Page)}\label{fig:History Page}
+\end{figure}
+
+\clearpage
+\subsection{ หน้าโปรไฟล์ (Profile Page) }
+แสดงรายละเอียดของข้อมูลผู้ใช้งาน การตั้งค่าทั่วไป และรายการล่าสุดของผู้ใช้งานได้ โดยสามารถแก้ไขอัพเดทข้อมูลผู้ใช้ได้
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/Profile Page.png}}
+\caption{หน้าโปรไฟล์ (Profile Page)}\label{fig:Profile Page}
+\end{figure}
+
+\subsection{ หน้าจอหลักแอดมิน (Dashboard) }
+แสดงเกี่ยวกับรวมข้อมูลทั้งหมดไว้ในที่เดียวแอดมินสามารถเห็นแผนที่ของลานจอดทั้งหมด ดูได้ทันทีว่าลานไหนว่าง ลานไหนเต็ม พร้อมกราฟสถิติสรุปจำนวนที่จอดและการใช้งานแต่ละวัน
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/Dashboard.png}}
+\caption{หน้าจอหลักแอดมิน (Dashboard)}\label{fig:Dashboard}
+\end{figure}
+
+\clearpage
+\subsection{ หน้าระบบสถานะเรียลไทม์ (Real-time system status) }
+ข้อมูลจากแต่ละลานจอดจะอัปเดตอัตโนมัติ แสดงเป็นสี เพื่อให้แอดมินเห็นภาพรวมทั้งหมดแบบสดๆ และสามารถจัดการได้ทันที
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/Real-time system status.png}}
+\caption{หน้าระบบสถานะเรียลไทม์ (Real-time system status)}\label{fig:Real-time system status}
+\end{figure}
+
+\subsection{ หน้าระบบจัดการข้อมูลที่จอดรถ (Parking management system) }
+แสดงข้อมูลที่แอดมินสามารถเพิ่ม แก้ไข หรือลบข้อมูลของลานจอดได้เอง ได้แก่ ชื่อสถานที่, พิกัด GPS, จำนวนช่องจอด และประเภทของที่จอด รวมถึงอัปโหลดรูปภาพหรือแผนผังลานจอดได้ด้วย
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/Parking management system.png}}
+\caption{หน้าระบบจัดการข้อมูลที่จอดรถ (Parking management system)}\label{fig:Parking management system}
+\end{figure}
+
+\clearpage
+\subsection{ หน้าระบบจัดการผู้ใช้ (User management system) }
+สามารถจัดการบัญชีต่างๆ ได้ เช่น เจ้าของลานจอด พนักงาน หรือผู้ดูแลพื้นที่ โดยกำหนดสิทธิ์การเข้าถึงได้ตามระดับความรับผิดชอบ
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/User management system.png}}
+\caption{หน้าระบบจัดการผู้ใช้ (User management system)}\label{fig:User management system}
+\end{figure}
+
+\subsection{ หน้าขออนุญาตสิทธิ (Request permission) }
+สามารถจัดการสิทธิ์การเข้าถึง และบอกจำนวนคำขอ request ทั้งหมด
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.8\textwidth]{./Section 2/User management system.png}}
+\caption{หน้าขออนุญาตสิทธิ (Request permission)}\label{fig:Request permission}
+\end{figure}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% ความคืบหน้า และงานในอนาคต %%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\clearpage
+\section{ความคืบหน้า และงานในอนาคต}
+\subsection{ ด้านการออกแบบระบบ }
+\begin{itemize}
+    \item ในส่วนของ Architectural Design กลุ่มของพวกเราได้ทำการออกแบบสถาปัตยกรรมระบบโดยใช้หลักการ Microservices Architecture ร่วมกับรูปแบบ CQRS  และ Event Sourcing เพื่อรองรับการขยายตัวของระบบและการจัดการข้อมูลที่มีความซับซ้อน โดยได้กำหนดขอบเขตของ Service ต่างๆ เช่น User Service, Reservation Service และ Parking Service ไว้ชัดเจน
+    \item ในส่วนของ Database Design ได้ทำการออกแบบโครงสร้างข้อมูล Class Diagram เพื่อรองรับการเก็บข้อมูลผู้ใช้งาน, สถานะช่องจอด และประวัติการทำรายการของผู้ใช้งาน
+\end{itemize}
+
+\subsection{ การพัฒนาส่วน Front-end }
+คณะผู้จัดทำได้พัฒนา Mobile Application โดยใช้เฟรมเวิร์ก Ionic ร่วมกับ Angular และตกแต่งหน้าตาด้วย Tailwind CSS เพื่อให้ได้ User Interface ที่ทันสมัยและตอบสนองการใช้งาน Responsive โดยมีความคืบหน้าในการ Implement ฟีเจอร์หลักดังนี้
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 3/Parking Map Page.png}}
+\caption{Parking Map Page}\label{fig:Parking Map Page}
+\end{figure}
+\vspace{-0.5cm}
+
+\clearpage
+\subsubsection{ Parking Map Page }
+\begin{itemize}
+    \item พัฒนาหน้าแสดงผลแผนที่และรายการลานจอดรถ
+    \item ระบบสามารถแสดงสถานะลานจอดรถ (ว่าง/เต็ม/ปิดบริการ) และประเภทรถที่รองรับ (รถยนต์, EV, มอเตอร์ไซค์) ได้อย่างถูกต้อง
+    \item Implement ระบบค้นหาและตัวกรอง (Filter) สำหรับแยกประเภทรถและสถานะ
+\end{itemize}
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 3/Parking Detail Page.png}}
+\caption{Parking Detail Page}\label{fig:Parking Detail Page}
+\end{figure}
+
+\subsubsection{ Parking Detail Page }
+\begin{itemize}
+    \item พัฒนาหน้ารายละเอียดลานจอดรถ  ซึ่งแสดงข้อมูลความจุ, เวลาเปิด-ปิดตามตารางกิจกรรม , และสิ่งอำนวยความสะดวก
+    \item รองรับการแสดงผลตารางเวลาแบบ Dynamic ตามวันในสัปดาห์
+\end{itemize}
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 3/Parking Detail Page.png}}
+\caption{Parking Detail Page}\label{fig:Parking Detail Page}
+\end{figure}
+
+\clearpage
+\subsubsection{ Reservation Page}
+\begin{itemize}
+    \item พัฒนาระบบเลือกวันและเวลาในการจอง โดยมีการตรวจสอบช่วงเวลา (Time Slot) ความถี่ 15-60 นาที และตรวจสอบสถานะว่าง/เต็ม เบื้องต้นด้วย Mock Data
+    \item พัฒนาระบบเลือกชั้นและโซนที่จอดรถ รองรับการกรองข้อมูลแบบ Real-time บนหน้าจอ
+    \item พัฒนาหน้าจอ Visual Grid สำหรับเลือกช่องจอดรถแบบระบุตำแหน่ง (Specific Slot Selection) ผู้ใช้สามารถเห็นผังช่องจอด เลือกช่องที่ต้องการ และระบบจะแสดงสถานะ (Available/Booked/Selected) ได้อย่างถูกต้อง
+    \item พัฒนาหน้าสรุปข้อมูลการจอง แสดงรายละเอียด สถานที่, เวลา, ประเภทรถ, และตำแหน่งช่องจอด ก่อนกดยืนยัน
+\end{itemize}
+
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 3/Reservation Page.png}}
+\caption{Reservation Page}\label{fig:Reservation Page}
+\end{figure}
+
+\clearpage
+\subsection{ การจำลองข้อมูลและการทดสอบเบื้องต้น (Data Simulation) }
+\begin{figure}[!h]\centering
+\setlength{\fboxrule}{0.2mm}
+\setlength{\fboxsep}{5pt}  
+\fbox{\includegraphics[width=0.2\textwidth]{./Section 3/Data Simulation Page.png}}
+\caption{Data Simulation Page}\label{fig:Data Simulation Page}
+\end{figure}
+
+เนื่องจากระบบ Backend อยู่ระหว่างการพัฒนาเชื่อมต่อ ในเฟสนี้จึงได้ทำการสร้าง Mock Data Services ภายใน Application เพื่อจำลองสถานการณ์ต่างๆ เช่น การจำลองสถานะช่องจอดเต็ม, การจำลองตารางเวลาเปิด-ปิดของตึก, และการจำลองการส่งข้อมูลระหว่าง Component เพื่อทดสอบ User Journey ให้สมบูรณ์
+
+\subsection{ ความคืนหน้าเมื่อเปรียบเทียบกับแผนการดำเนินงาน }
+% ตรวจสอบว่าใส่ package นี้ในส่วนบนสุดของไฟล์หรือยังนะครับ
+% \usepackage{tabularx}
+% \usepackage[table]{xcolor}
+% \usepackage{float}
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.5}
+    \definecolor{lightgray}{gray}{0.9}
+    \begin{tabularx}{\textwidth}{| >{\raggedright\arraybackslash}p{4.5cm} | l | >{\raggedright\arraybackslash}X | l |}
+        \hline
+        \rowcolor{lightgray} 
+        \textbf{งานในแผน} & \textbf{ช่วงเวลา} & \textbf{ปัจจุบัน} & \textbf{การประเมินผล} \\
+        \hline
+        1. ออกแบบและสร้างต้นแบบแอปพลิเคชัน & ต.ค. - พ.ย. & พัฒนาหน้าจอ UI เสร็จสมบูรณ์พร้อม Interactive Animation & ล่าช้าเล็กน้อย \\
+        \hline
+        2. พัฒนาระบบแสดงผลแผนที่ & พ.ย. - ธ.ค. & ระบบแผนที่ทำงานสมบูรณ์ รองรับ Geohash, Pin และการระบุตำแหน่งผู้ใช้ & ล่าช้าเล็กน้อย \\
+        \hline
+        3. เชื่อมต่อฐานข้อมูลและ API & พ.ย. - ธ.ค. & อยู่ระหว่างการจำลองข้อมูล เพื่อทดสอบการทำงานฝั่งหน้าบ้าน ก่อนเชื่อมต่อระบบจริง & ล่าช้าเล็กน้อย \\
+        \hline
+        4. พัฒนาระบบตรวจสอบเงื่อนไขการจอง & พ.ย. & พัฒนาอัลกอริทึมตรวจสอบช่วงเวลา, การเช็ค Cron Schedule และการเลือกช่องจอดแบบระบุตำแหน่งเสร็จสมบูรณ์ & ล่าช้าเล็กน้อย \\
+        \hline
+        5. เชื่อมต่อระบบทั้งหมด & ธ.ค. & ยังไม่ได้เริ่มการเชื่อมต่อ Frontend เข้ากับ Backend จริง & รอดำเนินการ \\
+        \hline
+    \end{tabularx}
+    \caption{ตารางสรุปผลการดำเนินงานเปรียบเทียบกับแผนงาน}
+    \label{tab:project_status_comparison}
+\end{table}
+\clearpage
+การประเมินผลความคืบหน้า (Evaluation of Current Progress) จากการประเมินผลการดำเนินงานในปัจจุบันเทียบกับแผนงาน (Gantt Chart) พบว่า
+\begin{itemize}
+    \item การออกแบบ UX/UI และการพัฒนา Frontend Application มีความคืบหน้าไปกว่า 60เปอร์เซ็น ของฟีเจอร์ฝั่งผู้ใช้งานทั่วไป ระบบการจอง สามารถทำงานได้ไหลลื่นในระดับ Prototype
+    \item การเชื่อมต่อกับ Backend (API Integration) และระบบฐานข้อมูลจริงยังอยู่ในระยะเริ่มต้น การพัฒนาโมดูล AI สำหรับตรวจจับป้ายทะเบียน อยู่ในขั้นตอนการศึกษาและทดลองโมเดล ซึ่งต้องเร่งดำเนินการเพื่อให้ทันต่อการรวมระบบในเทอมถัดไป
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% แผนการดำเนินงานในภาคการศึกษาถัดไป  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{ แผนการดำเนินงานในภาคการศึกษาถัดไป }
+เพื่อให้โครงงานเสร็จสมบูรณ์ตามวัตถุประสงค์ คณะผู้จัดทำได้วางแผนการดำเนินงานสำหรับภาคการศึกษาที่ 2 ดังนี้
+\subsubsection{ Backend Development and Integration (เดือนที่ 1-2) }
+\begin{itemize}
+    \item พัฒนา API ให้ครบทุก Service ตามที่ออกแบบไว้ (Auth, Reservation, Payment)
+    \item เชื่อมต่อ Frontend เข้ากับ Supabase (Real Database) เพื่อแทนที่ Mock Data ทั้งหมด
+    \item Implement ระบบ Authentication และ Authorization แบ่งสิทธิ์ User, Staff, Admin
+\end{itemize}
+
+\subsubsection{ Advanced Features Development (เดือนที่ 3) }
+\begin{itemize}
+    \item พัฒนาระบบ E-Stamp และ QR Code สำหรับส่วนลด
+    \item พัฒนาระบบ Admin Dashboard สำหรับดูสถิติและจัดการพื้นที่
+\end{itemize}
+
+\subsubsection{ Testing and Deployment (เดือนที่ 4) }
+\begin{itemize}
+    \item ทำการทดสอบระบบแบบ Integration Testing (Frontend + Backend + AI)
+    \item ทำการทดสอบ User Acceptance Test กับกลุ่มผู้ใช้งานตัวอย่าง
+    \item Deploy ระบบขึ้น Server จริง (Docker/Cloud) และจัดทำรายงานฉบับสมบูรณ์
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% Experiments %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{ผลการดำเนินงาน}
+
+
+\emph{หัวข้อต่าง ๆ ในแต่ละบทเป็นเพียงตัวอย่างเท่านั้น หัวข้อที่จะใส่ในแต่ละบทขึ้นอยู่กับโปรเจคของนักศึกษาและอาจารย์ที่ปรึกษา}
+
+
+ตัวอย่างการใส่อ้างอิงที่มา -> \cite{hypersense} ถ้าต้องการใส่แหล่งอ้างอิงมากกว่า 1 ให้ทำดังนี้ -> \cite{hypersense,bworld} 
+
+You can title this chapter as \textbf{Preliminary Results} ผลการดำเนินงานเบื้องต้น or \textbf{Work Progress} ความก้าวหน้าโครงงาน for the progress reports. Present implementation or experimental results here and discuss them.
+ใส่เฉพาะหัวข้อที่เกี่ยวข้องกับงานที่ทำ 
+
+\section{ประสิทฺธิภาพการทำงานของระบบ} 
+\section{ความพึงพอใจการใช้งาน}
+\section{การวิเคราะห์ข้อมูลและผลการทดลอง}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% Conclusions %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{บทสรุป}
+
+
+\emph{หัวข้อต่าง ๆ ในแต่ละบทเป็นเพียงตัวอย่างเท่านั้น หัวข้อที่จะใส่ในแต่ละบทขึ้นอยู่กับโปรเจคของนักศึกษาและอาจารย์ที่ปรึกษา}
+
+
+
+This chapter is optional for proposal and progress reports but 
+is required for the final report.
+
+\section{สรุปผลโครงงาน}
+สรุปว่าโครงงานบรรลุตามวัตถุประสงค์ที่ตั้งไว้หรือไม่ อย่างไร 
+
+\section{ปัญหาที่พบและการแก้ไข}
+State your problems and how you fixed them.
+
+\section{ข้อจำกัดและข้อเสนอแนะ}
+ข้อจำกัดของโครงงาน What could be done in the future to make your projects better.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% Bibliography %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%% Comment this in your report to show only references you have
+%%%% cited. Otherwise, all the references below will be shown.
+%\nocite{*}
+%% Use the kmutt.bst for bibtex bibliography style 
+%% You must have cpe.bib and string.bib in your current directory.
+%% You may go to file .bbl to manually edit the bib items.
+
+% Sept, 2021 by Thanin
+% improve url breaks to prevent unnecessary big white spaces in some cases
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\UrlOrds}
+\makeatother
+% 
+
+\bibliographystyle{kmutt}
+\bibliography{string,cpe}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%% Appendix %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\appendix{ชื่อภาคผนวกที่ 1}
+\noindent{\large\bf ใส่หัวข้อตามความเหมาะสม} \\
+
+This is where you put hardware circuit diagrams, detailed experimental data in tables or source codes, etc.. \\ \bigskip
+
+
+ \begin{figure}[!h]
+\caption{This is the figure x11 ทดสอบ จาก \href{https://www.google.com} {https://www.google.com}}\label{fig:x1}
+\end{figure}
+
+
+This appendix describes two static allocation methods for fGn (or fBm)
+traffic. Here, $\lambda$ and $C$ are respectively the traffic arrival
+rate and the service rate per dimensionless time step. Their unit are
+converted to a physical time unit by multiplying the step size
+$\Delta$. For a fBm self-similar traffic source,
+Norros~\cite{norros95} provides its EB as
+\begin{equation}\label{eq:norros}
+  C = \lambda + (\kappa(H)\sqrt{-2\ln\epsilon})^{1/H}a^{1/(2H)}x^{-(1-H)/H}\lambda^{1/(2H)}
+\end{equation}
+where $\kappa(H) = H^H(1-H)^{(1-H)}$. Simplicity in the calculation is
+the attractive feature of (\ref{eq:norros}).
+
+The MVA technique developed in~\cite{kim01} so far provides the most
+accurate estimation of the loss probability compared to previous
+bandwidth allocation techniques according to simulation results.
+Consider a discrete-time queueing system with constant service rate
+$C$ and input process $\lambda_n$ with $\mathbb{E}\{\lambda_n\} =
+\lambda$ and $\mathrm{Var}\{\lambda_n\} = \sigma^2$.  Define $X_n \equiv
+\sum_{k=1}^n \lambda_k - Cn$.  The loss probability due to the MVA
+approach is given by
+\begin{equation}\label{eq:loss_mva}
+  \varepsilon \approx \alpha e^{-m_x/2}
+\end{equation}
+where
+\begin{equation}\label{eq:mx}
+m_x = \min_{n \geq 0} \frac{((C-\lambda)n + B)^2}{\mathrm{Var}\{X_n\}} =
+\frac{((C-\lambda)n^\ast + B)^2}{\mathrm{Var}\{X_{n^{\ast}}\}}
+\end{equation} 
+and 
+\begin{equation}\label{eq:alpha}
+  \alpha =
+  \frac{1}{\lambda\sqrt{2\pi\sigma^2}}\exp\left(\frac{(C-\lambda)^2}{2\sigma^2}\right)
+  \int_C^\infty (r-C)\exp\left(\frac{(r-\lambda)^2}{2\sigma^2}\right)\, dr
+\end{equation}
+For a given $\varepsilon$, we numerically solve for $C$ that satisfies
+(\ref{eq:loss_mva}). Any search algorithm can be used to do the task.
+Here, the bisection method is used.  
+
+Next, we show how $\mathrm{Var}\{X_n\}$ can be determined.  Let
+$C_{\lambda}(l)$ be the autocovariance function of $\lambda_n$.  The
+MVA technique basically approximates the input process $\lambda_n$
+with a Gaussian process, which allows $\mathrm{Var}\{X_n\}$ to be
+represented by the autocovariance function.  In particular, the
+variance of $X_n$ can be expressed in terms of $C_{\lambda}(l)$ as
+\begin{equation}
+  \mathrm{Var}\{X_n\} = nC_{\lambda}(0) + 2\sum_{l=1}^{n-1} (n-l)C_{\lambda}(l)
+\end{equation} 
+Therefore, $C_{\lambda}(l)$ must be known in the MVA technique, either
+by assuming specific traffic models or by off-line analysis in case of
+traces.  In most practical situations, $C_{\lambda}(l)$ will not be
+known in advance, and an on-line measurement algorithm developed
+in~\cite{eun01} is required to jointly determine both $n^\ast$ and
+$m_x$. For fGn traffic, $\mathrm{Var}\{X_n\}$ is equal to $\sigma^2
+n^{2H}$, where $\sigma^2 = \mathrm{Var}\{\lambda_n\}$, and we can find
+the $n^\ast$ that minimizes (\ref{eq:mx}) directly. Although $\lambda$
+can be easily measured, it is not the case for $\sigma^2$ and $H$.
+Consequently, the MVA technique suffers from the need of prior
+knowledge traffic parameters.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%% The 2nd appendix %%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\appendix{ชื่อภาคผนวกที่ 2}
+\noindent{\large\bf ใส่หัวข้อตามความเหมาะสม} \\
+
+
+ \begin{figure}[!h]
+\caption{This is the figure x11 ทดสอบ จาก \href{https://www.google.com} {https://www.google.com}}\label{fig:x1}
+\end{figure}
+
+Next, we show how $\mathrm{Var}\{X_n\}$ can be determined.  Let
+$C_{\lambda}(l)$ be the autocovariance function of $\lambda_n$.  The
+MVA technique basically approximates the input process $\lambda_n$
+with a Gaussian process, which allows $\mathrm{Var}\{X_n\}$ to be
+represented by the autocovariance function.  In particular, the
+variance of $X_n$ can be expressed in terms of $C_{\lambda}(l)$ as
+\begin{equation}
+  \mathrm{Var}\{X_n\} = nC_{\lambda}(0) + 2\sum_{l=1}^{n-1} (n-l)C_{\lambda}(l)
+\end{equation} 
+
+\noindent{\large\bf Add more topic as you need} \\
+
+Therefore, $C_{\lambda}(l)$ must be known in the MVA technique, either
+by assuming specific traffic models or by off-line analysis in case of
+traces.  In most practical situations, $C_{\lambda}(l)$ will not be
+known in advance, and an on-line measurement algorithm developed
+in~\cite{eun01} is required to jointly determine both $n^\ast$ and
+$m_x$. For fGn traffic, $\mathrm{Var}\{X_n\}$ is equal to $\sigma^2
+n^{2H}$, where $\sigma^2 = \mathrm{Var}\{\lambda_n\}$, and we can find
+the $n^\ast$ that minimizes (\ref{eq:mx}) directly. Although $\lambda$
+can be easily measured, it is not the case for $\sigma^2$ and $H$.
+Consequently, the MVA technique suffers from the need of prior
+knowledge traffic parameters. 
+
+
+
+
+
+\end{document}
